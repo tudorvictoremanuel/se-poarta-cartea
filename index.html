@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Se Poartă Cartea</title>
+<meta name="description" content="Se Poartă Cartea — genți, bijuterii literare, semne de carte și jurnale. O galerie de obiecte pentru cei care poartă cartea cu ei.">
+<meta property="og:title" content="Se Poartă Cartea">
+<meta property="og:description" content="Genți, bijuterii literare și obiecte pentru cititori. Stilul se citește.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="media/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Se Poartă Cartea","logo":"media/logo-horizontal.svg","description":"Genți, bijuterii literare, semne de carte și jurnale."}</script>
+<script type="application/ld+json" id="ld-page"></script>
+<style>
+/* VOICE  hushed luxury: a fashion house that thinks like a publisher
+   IDEA   a white gallery catalogue: monochrome walls, the objects bring the colour
+   PICTURE campaign photography and the original product photography, large and uncropped
+   COLOUR white #FFF 75%, black #0A0A0A 15%, gallery #F5F5F3 / silver #E5E5E5 / graphite #242424, colour only from products
+   TYPE   Instrument Serif for editorial display + Inter Tight for interface and text
+   LAYOUT laptop: copy column + large picture, generous gutters; phone: picture, title, controls */
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:light;--w:#FFFFFF;--k:#0A0A0A;--gw:#F5F5F3;--sv:#E5E5E5;--gr:#242424;--mute:#666666;--accent:#1F8A63;--serif:'Instrument Serif',Didot,'Bodoni 72',Georgia,serif;--sans:'Inter Tight','Helvetica Neue',Arial,sans-serif;--ease:cubic-bezier(.7,0,.2,1);--out:cubic-bezier(.2,.7,.1,1);--hh:80px;--g:max(4vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--w);color:var(--k);font:400 16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+input[type=search]::-webkit-search-cancel-button{display:none}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-80px;z-index:300;background:var(--k);color:var(--w);padding:12px 16px;font-size:14px}
+.skip:focus{top:12px}
+.band{padding:clamp(56px,7.5vw,120px) var(--g)}
+.wrap{max-width:1440px;margin:0 auto}
+.h1{font:400 clamp(56px,8vw,128px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.h2{font:400 clamp(44px,5.6vw,92px)/.95 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.lead{font:400 clamp(26px,2.7vw,40px)/1.18 var(--serif);text-wrap:pretty}
+.label{font-size:13px;font-weight:500;color:var(--mute)}
+.body{max-width:60ch;color:var(--gr)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;background:var(--k);color:var(--w);border:1px solid var(--k);font-size:14px;font-weight:500;letter-spacing:.01em;transition:background .35s,color .35s}
+.btn:hover{background:var(--w);color:var(--k)}
+.btn.inv{background:var(--w);color:var(--k);border-color:var(--w)}
+.btn.inv:hover{background:transparent;color:var(--w)}
+.btn.line{background:transparent;color:var(--k)}
+.btn.line:hover{background:var(--k);color:var(--w)}
+.lnk,.nav a,.tabs button,.cat-nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500}
+.lnk::after,.nav a::after,.tabs button::after,.cat-nav a::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--ease)}
+.lnk::after{transform:scaleX(1);transform-origin:left}
+.lnk:hover::after{animation:sweep .8s var(--ease)}
+.nav a:hover::after,.nav a[aria-current]::after,.tabs button:hover::after,.tabs button[aria-pressed=true]::after,.cat-nav a:hover::after,.cat-nav a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+@keyframes sweep{0%{transform:scaleX(1);transform-origin:right}49%{transform:scaleX(0);transform-origin:right}50%{transform-origin:left}100%{transform:scaleX(1);transform-origin:left}}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+.ib{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;font-size:14px;font-weight:500}
+/* header */
+.hdr{position:sticky;top:0;z-index:60;height:var(--hh);background:var(--w);border-bottom:1px solid var(--sv);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding:0 var(--g)}
+.hdr-l{display:flex;align-items:center;gap:clamp(18px,2.4vw,40px)}
+.hdr-r{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.logo{display:block;color:var(--k)}
+.logo svg{display:block;height:52px;width:auto;aspect-ratio:1532/742}
+.nav{display:flex;gap:clamp(16px,2vw,30px)}
+.cnt{font-variant-numeric:tabular-nums}
+@media(max-width:1180px){.nav{display:none}}
+@media(max-width:600px){:root{--hh:64px}.logo svg{height:40px}.ib .t{display:none}.hdr{gap:4px}}
+/* overlays */
+.scrim{position:fixed;inset:0;z-index:89;background:rgba(10,10,10,.32);opacity:0;pointer-events:none;transition:opacity .4s}
+.scrim.on{opacity:1;pointer-events:auto}
+.turn{position:fixed;inset:0;z-index:250;pointer-events:none;overflow:hidden}
+.turn i{position:absolute;inset:0;transform:translateX(101%)}
+.turn .t1{background:var(--k)}
+.turn .t2{background:var(--w);display:grid;place-items:center}
+.menu{position:fixed;inset:0;z-index:120;background:var(--w);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);overflow:auto}
+.menu[hidden],.search[hidden],.bag[hidden]{display:none}
+.menu-l{display:flex;flex-direction:column;padding:0 var(--g) 40px;min-height:100%}
+.menu-top{height:var(--hh);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--sv);margin-bottom:clamp(24px,5vh,56px)}
+.menu-top .logo svg{height:44px}
+.mlinks a{display:flex;align-items:baseline;gap:16px;font:400 clamp(44px,6.2vw,96px)/1.02 var(--serif);letter-spacing:-.015em;padding:2px 0;transition:color .3s,transform .6s var(--ease)}
+.mlinks a small{font:500 13px var(--sans);color:var(--mute)}
+.mlinks:hover a{color:#B5B5B5}
+.mlinks a:hover,.mlinks a:focus-visible{color:var(--k);transform:translateX(12px)}
+.mlinks li{overflow:hidden}
+.menu.anim .mlinks a{animation:rise .9s var(--out) both;animation-delay:calc(var(--i)*55ms + 120ms)}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.msub{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:auto;padding-top:40px}
+.menu-r{position:sticky;top:0;height:100vh;background:var(--gw);overflow:hidden}
+.menu-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s,transform 1.4s var(--out)}
+.menu-r img.off{opacity:0;transform:scale(1.04)}
+@media(max-width:860px){.menu{grid-template-columns:1fr}.menu-r{display:none}}
+@media(max-width:600px){.mlinks a{font-size:clamp(34px,10vw,44px)}.mlinks a small{display:none}}
+.search{position:fixed;left:0;right:0;top:0;z-index:110;background:var(--w);border-bottom:1px solid var(--sv);max-height:100vh;overflow:auto;padding:0 var(--g) 48px}
+.search-bar{display:flex;align-items:center;gap:16px;height:var(--hh);border-bottom:1px solid var(--k);margin-bottom:32px}
+.search-bar input{flex:1;border:0;outline:0;background:none;font:400 clamp(28px,3.4vw,44px) var(--serif);height:100%}
+.search-bar input::placeholder{color:#9A9A9A}
+.bag{position:fixed;top:0;right:0;bottom:0;z-index:120;width:min(460px,100vw);background:var(--w);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .55s var(--ease)}
+.bag.on{transform:none}
+.bag-h{display:flex;align-items:center;justify-content:space-between;height:var(--hh);padding:0 24px;border-bottom:1px solid var(--sv)}
+.bag-h h2{font:400 32px var(--serif)}
+.bag-list{flex:1;overflow:auto;padding:8px 24px}
+.bag-it{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--sv);font-size:14px}
+.bag-it img{width:96px;height:96px;object-fit:cover;background:var(--gw)}
+.bag-it .v{color:var(--mute)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--sv);margin-top:10px}
+.qty button{width:36px;height:36px}
+.qty span{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.rm{font-size:13px;color:var(--mute);text-decoration:underline;align-self:start;min-height:32px}
+.bag-f{padding:24px;border-top:1px solid var(--sv);display:grid;gap:14px}
+.bag-f .row{display:flex;justify-content:space-between;font-size:15px}
+.note{font-size:13px;color:var(--mute)}
+.empty{padding:48px 0;text-align:left}
+.empty p{font:400 28px/1.2 var(--serif);margin-bottom:20px}
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - var(--hh)),920px);background:var(--w);overflow:hidden}
+.hero-copy{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;gap:28px;padding:clamp(40px,5vw,80px) var(--g)}
+.hero-h{font:400 clamp(68px,8.6vw,156px)/.88 var(--serif);letter-spacing:-.025em}
+.hero-sub{max-width:34ch;font-size:17px;color:var(--gr)}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.hero-ctrl{display:flex;align-items:center;gap:18px;margin-top:8px}
+.bars{display:flex;gap:8px;flex:1;max-width:280px}
+.bars button{flex:1;height:44px;display:flex;align-items:center}
+.bars button i{position:relative;display:block;width:100%;height:1px;background:var(--sv);overflow:hidden}
+.bars button i::after{content:"";position:absolute;inset:0;background:currentColor;transform:scaleX(0);transform-origin:left}
+.bars button.done i::after{transform:scaleX(1)}
+.bars button.run i::after{animation:fillbar var(--dur,6500ms) linear forwards}
+.hero.paused .bars button.run i::after{animation-play-state:paused}
+@keyframes fillbar{to{transform:scaleX(1)}}
+.hero-media{position:relative;overflow:hidden;background:var(--gw);isolation:isolate;z-index:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .01s .7s}
+.slide.on{opacity:1;transition:none;z-index:1}
+.slide img,.half img{width:100%;height:100%;object-fit:cover}
+.slide.on img{animation:settle 2.2s var(--out) both}
+@keyframes settle{from{transform:scale(1.07)}to{transform:none}}
+.half{position:absolute;inset:0;z-index:4;pointer-events:none}
+.hero-cap{position:absolute;right:var(--g);bottom:20px;z-index:5;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;background:var(--w);font-size:13px;font-weight:500}
+.hero.full{grid-template-columns:minmax(0,1fr);min-height:min(calc(100svh - var(--hh)),980px)}
+.hero.full .hero-media{position:absolute;inset:0}
+.hero.full .hero-copy{max-width:760px}
+.hero.full[data-tone=dark] .hero-copy{color:var(--w)}
+.hero.full[data-tone=dark] .hero-sub{color:rgba(255,255,255,.86)}
+.hero.full[data-tone=dark] .btn{background:var(--w);color:var(--k);border-color:var(--w)}
+.hero.full[data-tone=dark] .bars button i{background:rgba(255,255,255,.35)}
+@media(max-width:900px){.slide img,.half img{object-position:var(--pm,50% 50%)!important}.hero.split .hero-media{aspect-ratio:1}.hero,.hero.full{grid-template-columns:minmax(0,1fr);min-height:0}.hero-media,.hero.full .hero-media{position:relative;aspect-ratio:4/5;order:-1}.hero.full .hero-copy{color:var(--k)!important}.hero.full .hero-sub{color:var(--gr)!important}.hero.full .btn{background:var(--k)!important;color:var(--w)!important}.hero-copy{padding-top:32px}.hero-cap{bottom:12px}}
+/* statement + logo reveal */
+.state{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(40px,7vw,140px);align-items:center}
+.state-mark{display:grid;place-items:center;background:var(--w)}
+.reveal{width:min(100%,380px);height:auto;color:var(--k)}
+.reveal rect{transform:scaleX(0);transform-box:fill-box;transform-origin:0 50%;transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*90ms)}
+.reveal.in rect{transform:none}
+.state-copy{display:grid;gap:28px}
+.state-copy .lead{font-size:clamp(30px,3.6vw,56px);line-height:1.08}
+@media(max-width:800px){.state{grid-template-columns:minmax(0,1fr)}.reveal{width:min(56vw,240px)}}
+/* punctuation */
+.punct{--h:clamp(150px,20vw,300px);position:relative;height:var(--h);overflow:hidden;pointer-events:none}
+.gl{position:absolute;left:50%;top:50%;font:400 calc(var(--h)*var(--s)) var(--serif);line-height:1;white-space:nowrap;transform:translate(-50%,calc(-50% + var(--dy) + 30%)) rotate(-8deg);opacity:0;transition:transform 1.6s var(--out),opacity 1.2s}
+.in .gl{transform:translate(-50%,calc(-50% + var(--dy)));opacity:1}
+.jw-glyphs i:nth-child(2) .gl{transition-delay:.12s}.jw-glyphs i:nth-child(3) .gl{transition-delay:.24s}
+.g-lo{--s:2.5;--dy:-.358em}.g-hi{--s:2.5;--dy:.276em}.g-sc{--s:1.15;--dy:-.184em}.g-am{--s:1;--dy:.022em}.g-pt{--s:4.2;--dy:-.296em}
+/* colour edit */
+.ce{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,6vw,112px);align-items:center}
+.ce-stage{position:relative;aspect-ratio:1;background:var(--gw);overflow:hidden}
+.ce-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .9s var(--out),transform 1.6s var(--out)}
+.ce-stage img.off{opacity:0;transform:scale(1.04)}
+.ce-wash{position:absolute;inset:0;z-index:3;background:var(--accent);clip-path:inset(100% 0 0 0);pointer-events:none}
+.ce-copy{display:grid;gap:26px}
+.ce-name{font:400 clamp(76px,10.5vw,176px)/.9 var(--serif);letter-spacing:-.03em;color:var(--accent);white-space:nowrap;overflow:hidden;padding-bottom:.08em;transition:color .6s}
+.ce-name span{display:inline-block;animation:up .9s var(--out) both;animation-delay:calc(var(--i)*35ms)}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.sw{display:flex;flex-wrap:wrap;gap:6px}
+.sw button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:box-shadow .3s}
+.sw button i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(10,10,10,.12)}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 1px var(--k)}
+.sw button:hover{box-shadow:0 0 0 1px var(--sv)}
+.sw button[aria-pressed=true]:hover{box-shadow:0 0 0 1px var(--k)}
+.opt-l{font-size:14px}
+.opt-l b{font-weight:500}
+@media(max-width:860px){.ce{grid-template-columns:minmax(0,1fr)}.ce-name{font-size:clamp(64px,20vw,120px)}}
+/* grids and cards */
+.sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(28px,4vw,56px)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 24px}
+.tabs button{color:var(--mute);transition:color .3s}
+.tabs button:hover,.tabs button[aria-pressed=true]{color:var(--k)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(12px,1.6vw,24px)}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{display:block}
+.card-media{position:relative;display:block;aspect-ratio:1;background:var(--gw);overflow:hidden}
+.card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s var(--out),transform 1.4s var(--out)}
+.card-media .m2{opacity:0}
+@media(hover:hover){.card:hover .m2{opacity:1}.card:hover .m1{transform:scale(1.025)}}
+.card-info{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding-top:14px;font-size:14px;line-height:1.4}
+.card-n{font-weight:500}
+.card-v{grid-column:1/-1;color:var(--mute)}
+.price{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(10,10,10,.14)}
+.grid .card{animation:fadein .8s var(--out) both;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* macro detail */
+.macro{position:relative;height:320vh}
+.macro-pin{position:sticky;top:var(--hh);height:calc(100svh - var(--hh));display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);--p1:0;--p2:0;--p0:0}
+.macro-stage{position:relative;overflow:hidden;background:var(--gw)}
+.macro-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.macro-stage .l1{transform:scale(calc(1 + var(--p0)*.08));transform-origin:43% 47%}
+.macro-stage .l2{clip-path:circle(calc(var(--p1)*150%) at 43% 47%)}
+.macro-stage .l3{clip-path:inset(0 0 0 calc((1 - var(--p2))*100%))}
+.macro-copy{display:flex;flex-direction:column;justify-content:center;gap:36px;padding:clamp(32px,5vw,80px) var(--g)}
+.steps{display:grid;gap:26px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;opacity:.28;transition:opacity .6s}
+.steps li.on{opacity:1}
+.steps li::before{counter-increment:s;content:counter(s,lower-roman)".";font:italic 400 24px/1.2 var(--serif);grid-row:span 2}
+.steps h3{font:400 30px/1.1 var(--serif)}
+.steps p{font-size:15px;color:var(--gr);max-width:40ch}
+@media(max-width:860px){.macro{height:280vh}.macro-pin{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.macro-copy{padding:20px var(--g) 24px;gap:14px}.steps{gap:10px}.steps li{display:none}.steps li.on{display:grid}.macro-copy .h2{display:none}}
+.static .macro{height:auto}.static .macro-pin{position:relative;height:auto;top:0}.static .macro-stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:none}.static .macro-stage img{position:relative;aspect-ratio:1;clip-path:none!important;transform:none!important}.static .steps li{opacity:1;display:grid}
+/* lookbook */
+.look{position:relative;background:var(--w)}
+.look-pin{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);scrollbar-width:none}
+.look-pin::-webkit-scrollbar{display:none}
+.look-track{display:flex;align-items:center;gap:clamp(16px,2vw,32px);padding:24px var(--g) 52px;width:max-content}
+.look.pin .look-pin{position:sticky;top:var(--hh);height:calc(100svh - var(--hh));overflow:hidden;display:flex;align-items:center}
+.look.pin .look-track{will-change:transform}
+.look-title{flex:none;width:min(38vw,560px);scroll-snap-align:start;display:grid;gap:24px}
+.look-title .h1{font-size:clamp(72px,10vw,180px)}
+.look-item{flex:none;position:relative;height:min(70vh,760px);aspect-ratio:4/5;scroll-snap-align:center}
+.look-item a{display:block;height:100%;background:var(--gw);overflow:hidden}
+.look-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--out)}
+.look-item a:hover img{transform:scale(1.03)}
+.look-item figcaption{position:absolute;left:0;top:100%;padding-top:10px;font-size:13px;font-weight:500;white-space:nowrap}
+.look-item.wide{aspect-ratio:3/2}
+.look-word{flex:none;width:min(30vw,440px);font:italic 400 clamp(44px,5.4vw,96px)/.95 var(--serif);padding:0 clamp(8px,1.5vw,24px);scroll-snap-align:center}
+.look-word small{display:block;font:500 13px/1.4 var(--sans);font-style:normal;color:var(--mute);margin-bottom:14px}
+.look-nav{display:flex;gap:8px;padding:0 var(--g)}
+.look.pin .look-nav{display:none}
+@media(max-width:760px){.look-title{width:78vw}.look-item{height:64vh;max-height:560px}}
+/* jewellery (black chapter) */
+.jw{background:var(--k);color:var(--w);overflow:hidden}
+.jw-top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,112px);align-items:end;margin-bottom:clamp(40px,6vw,96px)}
+.jw-glyphs{--h:clamp(140px,16vw,260px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:var(--h)}
+.jw-glyphs i{position:relative;font-style:normal}
+.jw-glyphs .g-lo{--s:2.2}.jw-glyphs .g-sc{--s:1.05}.jw-glyphs .g-am{--s:.95}
+.jw .body{color:rgba(255,255,255,.78)}
+.jw-row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,2vw,32px)}
+.jw-feature{position:relative;background:var(--gr);overflow:hidden;min-height:420px}
+.jw-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.jw .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.jw .card-v{color:rgba(255,255,255,.62)}
+.jw .card-media{background:var(--gr)}
+@media(max-width:900px){.jw-top,.jw-row{grid-template-columns:minmax(0,1fr)}.jw .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.jw-feature{aspect-ratio:4/5;min-height:0}}
+/* editorial banners */
+.bnr{position:relative;display:block;height:clamp(480px,46vw,840px);overflow:hidden;background:var(--gw);color:var(--k)}
+.bnr[hidden],.dip[hidden]{display:none}
+.bnr>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 2.4s var(--out)}
+.bnr.in>img{transform:none}
+.bnr::after{content:"";position:absolute;inset:0;z-index:2;background:var(--k);transform-origin:right;transition:transform 1.15s var(--ease)}
+.bnr.in::after{transform:scaleX(0);transform-origin:left}
+.bnr-txt{position:absolute;z-index:3;left:var(--g);bottom:clamp(28px,4.5vw,64px);max-width:min(560px,80vw);display:grid;gap:24px;justify-items:start}
+.bnr-txt h2,.bnr-txt>p:first-child{font:400 clamp(44px,6.2vw,108px)/.96 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.bnr-txt p{font-size:16px;max-width:36ch}
+.bnr.r .bnr-txt{left:auto;right:var(--g);justify-items:end;text-align:right}
+.bnr[data-tone=dark]{color:var(--w)}
+.bnr[data-tone=dark] .btn{background:var(--w);color:var(--k);border-color:var(--w)}
+.bnr[data-tone=dark] .btn:hover{background:transparent;color:var(--w)}
+.bnr-col{height:clamp(360px,38vw,640px)}
+.bnr-col .bnr-txt>p:first-child{font-size:clamp(30px,3vw,44px)}
+@media(max-width:700px){.bnr{height:auto;background:var(--w)}.bnr>img{position:relative;aspect-ratio:4/5;object-position:var(--pm,50% 50%)!important}.bnr-col>img{aspect-ratio:1}.bnr-txt,.bnr.r .bnr-txt{position:static;padding:24px var(--g) 8px;justify-items:start;text-align:left;max-width:none}.bnr[data-tone=dark]{color:var(--k)}.bnr[data-tone=dark] .btn{background:var(--k);color:var(--w);border-color:var(--k)}}
+.dip-h{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:24px 64px;align-items:end;margin-bottom:clamp(32px,4vw,64px)}
+.dip-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,32px);align-items:start}
+.dip-grid figure{position:relative}
+.dip-grid figure:nth-child(2){margin-top:clamp(48px,9vw,180px)}
+.dip-grid a{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--gw)}
+.dip-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--out)}
+.dip-grid a:hover img{transform:scale(1.03)}
+.dip-grid figcaption{padding-top:12px;font-size:13px;font-weight:500}
+@media(max-width:700px){.dip-h{grid-template-columns:minmax(0,1fr)}}
+.gal .worn img{object-position:50% 20%}
+/* books + scarf */
+.bk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,96px);align-items:start}
+.bk-main{position:relative;aspect-ratio:1;background:var(--gw);overflow:hidden}
+.bk-main img{width:100%;height:100%;object-fit:cover}
+.bk-copy{display:grid;gap:28px;position:sticky;top:calc(var(--hh) + 32px)}
+.bk-mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;margin-top:12px}
+.sc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,96px);align-items:center}
+.sc-img{aspect-ratio:4/5;background:var(--gw);overflow:hidden}
+.sc-img img{width:100%;height:100%;object-fit:cover}
+.sc-copy{display:grid;gap:26px}
+.sc-copy .h1{font-style:italic}
+@media(max-width:900px){.bk,.sc{grid-template-columns:minmax(0,1fr)}.bk-copy{position:static}.sc-img{order:-1}}
+/* newsletter + footer */
+.nl{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,112px);align-items:end;border-top:1px solid var(--sv)}
+.field{display:flex;border-bottom:1px solid var(--k)}
+.field input{flex:1;height:56px;border:0;outline:0;background:none;font-size:17px}
+.field button{min-height:56px;padding:0 4px 0 16px;font-size:14px;font-weight:500}
+.msg{min-height:22px;margin-top:12px;font-size:14px;color:var(--gr)}
+@media(max-width:800px){.nl{grid-template-columns:minmax(0,1fr)}}
+.ft{background:var(--k);color:var(--w);padding:clamp(56px,7vw,112px) var(--g) 32px}
+.ft-top{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:40px clamp(24px,4vw,64px)}
+.ft-logo svg{height:150px;width:auto;aspect-ratio:836/1147;color:var(--w)}
+.ft h2{font:500 13px var(--sans);color:rgba(255,255,255,.6);margin-bottom:14px}
+.ft li a,.ft li span{display:inline-flex;min-height:36px;align-items:center;font-size:15px}
+.ft li a:hover{text-decoration:underline;text-underline-offset:4px}
+.ft-b{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:clamp(48px,6vw,96px);padding-top:24px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:rgba(255,255,255,.62)}
+@media(max-width:900px){.ft-top{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-logo{grid-column:1/-1}}
+/* inner pages */
+.pg-h{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 64px;align-items:end;padding-bottom:clamp(32px,4vw,56px)}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mute);margin-bottom:20px}
+.crumb a:hover{color:var(--k)}
+.pg-h .body{padding-bottom:10px}
+.cat-nav{display:flex;flex-wrap:wrap;gap:0 24px;border-bottom:1px solid var(--sv);margin-bottom:clamp(28px,4vw,48px)}
+.cat-nav a{color:var(--mute);transition:color .3s}
+.cat-nav a:hover,.cat-nav a[aria-current]{color:var(--k)}
+.count{margin-left:auto;align-self:center;font-size:13px;color:var(--mute)}
+@media(max-width:800px){.pg-h{grid-template-columns:minmax(0,1fr)}}
+.pdp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,80px);padding:clamp(16px,2vw,32px) var(--g) clamp(64px,8vw,128px)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}
+.gal figure{position:relative;aspect-ratio:1;background:var(--gw);overflow:hidden}
+.gal figure:first-child{grid-column:1/-1}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .wash{position:absolute;inset:0;z-index:2;background:var(--accent);clip-path:inset(100% 0 0 0);pointer-events:none}
+.gal-ctl{display:none}
+.info{position:sticky;top:calc(var(--hh) + 24px);align-self:start;display:grid;gap:22px;padding-top:8px}
+.info h1{font:400 clamp(40px,4.2vw,64px)/.98 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.info .price{font-size:18px}
+.tag{font-size:14px;color:var(--mute)}
+.ghost{font:italic 400 clamp(48px,6vw,96px)/1 var(--serif);color:var(--accent);height:1em;overflow:hidden;white-space:nowrap;transition:color .5s}
+.ghost span{display:inline-block;animation:up .8s var(--out) both;animation-delay:calc(var(--i)*30ms)}
+.acc{border-top:1px solid var(--sv)}
+.acc details{border-bottom:1px solid var(--sv)}
+.acc summary{display:flex;justify-content:space-between;align-items:center;min-height:56px;cursor:pointer;font-size:15px;font-weight:500;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font:300 22px var(--sans);transition:transform .4s var(--ease)}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc .in{padding:0 0 22px;font-size:15px;color:var(--gr)}
+.acc ul{display:grid;gap:6px}
+.acc li::before{content:"— "}
+.req{display:grid;gap:12px}
+@media(max-width:900px){.pdp{grid-template-columns:minmax(0,1fr);padding-top:0}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;margin:0 calc(var(--g)*-1);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{flex:0 0 100%;scroll-snap-align:start}.gal-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font-size:13px}.info{position:static}}
+.page-band{padding:clamp(40px,5vw,72px) var(--g) clamp(64px,8vw,128px)}
+.lb{display:grid;gap:clamp(48px,7vw,120px)}
+.lb-row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);align-items:end}
+.lb-row:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.lb-row:nth-child(even) figure{order:2}
+.lb-row figure{background:var(--gw);aspect-ratio:4/5;overflow:hidden}
+.lb-row img{width:100%;height:100%;object-fit:cover}
+.lb-row .lead{margin-bottom:16px}
+@media(max-width:800px){.lb-row,.lb-row:nth-child(even){grid-template-columns:minmax(0,1fr)}.lb-row:nth-child(even) figure{order:0}}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:1px solid var(--sv);padding-top:40px}
+.pr h3{font:400 34px/1.05 var(--serif);margin-bottom:12px}
+@media(max-width:800px){.pr{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}}
+::view-transition-group(pimg){animation-duration:.75s;animation-timing-function:cubic-bezier(.7,0,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="logo-h" viewBox="434 829 1532 742"><g fill="currentColor"><path fill-rule="nonzero" d="M 875.10 1533.30 C 863.05 1513.22 851.43 1490.45 820.97 1453.69 C 798.75 1426.87 781.17 1411.12 772.45 1403.96 C 786.64 1269.52 785.90 1089.72 781.66 1055.76 C 789.54 1059.00 796.05 1065.98 800.28 1075.47 C 812.02 1101.86 822.75 1129.07 837.19 1182.82 C 851.51 1236.11 858.23 1300.48 863.45 1334.32 C 870.40 1379.45 876.02 1475.26 875.10 1533.30 M 766.10 1364.02 C 757.73 1432.08 738.83 1497.86 725.39 1537.73 C 710.69 1515.68 670.12 1440.71 653.80 1431.42 C 664.08 1415.70 673.14 1400.53 679.62 1387.03 C 752.88 1234.41 757.66 1082.80 760.55 1051.17 C 762.32 1050.94 760.76 1051.03 762.57 1051.03 C 769.19 1051.03 774.21 1052.06 779.94 1054.92 C 781.92 1077.23 778.08 1266.60 766.10 1364.02 M 566.48 1510.07 L 566.48 1510.08 L 566.49 1510.07 L 566.49 1510.07 C 573.63 1514.37 580.92 1518.45 588.33 1522.32 C 608.43 1495.48 633.31 1462.66 653.46 1431.93 C 667.95 1440.76 715.85 1564.48 715.80 1564.60 C 725.19 1566.10 734.67 1567.28 744.25 1568.15 C 752.60 1536.20 762.83 1487.26 770.89 1417.99 C 771.37 1413.96 771.82 1409.88 772.26 1405.76 C 787.55 1418.20 809.82 1447.70 813.88 1453.37 C 839.76 1489.40 861.43 1540.82 869.44 1560.95 C 870.44 1560.74 871.44 1560.52 872.43 1560.30 C 873.53 1560.06 874.57 1559.83 875.59 1559.61 C 875.62 1559.61 875.65 1559.60 875.68 1559.59 C 881.89 1558.24 886.76 1557.13 893.36 1555.29 C 896.45 1515.32 893.76 1463.92 888.78 1421.93 C 864.88 1220.01 834.24 1135.28 807.40 1071.58 C 799.76 1053.45 781.37 1042.98 762.08 1042.98 C 744.14 1042.98 727.45 1052.66 718.51 1068.23 L 718.53 1068.24 C 718.51 1068.25 718.48 1068.27 718.48 1068.27 C 710.31 1085.29 706.92 1107.88 694.53 1147.30 C 681.12 1189.94 660.32 1241.82 636.98 1282.61 C 575.57 1389.99 512.77 1437.06 493.65 1454.69 C 499.48 1460.21 505.47 1465.56 511.60 1470.74 C 532.14 1450.75 597.80 1374 642.98 1291.58 C 701.25 1185.29 714.59 1099.32 725.58 1072.22 C 729.30 1065.76 733.58 1061.10 739.82 1057.45 C 736.44 1074.68 706.82 1226.64 675.18 1290.46 C 638.50 1364.48 564.44 1458.71 535.81 1489.73 C 538.68 1491.82 541.58 1493.88 544.51 1495.90 C 571.51 1466.16 636.81 1380.81 670.19 1318.76 C 713.48 1238.30 738.18 1074.97 740.93 1056.82 C 745.58 1054.11 752.48 1052.10 757.89 1051.33 C 754.30 1088.42 734.06 1281.42 660.75 1393.13 C 631.44 1437.80 597.08 1476.62 571.62 1504.47 "/><path fill-rule="nonzero" d="M 872.08 830.49 C 906.07 870.36 931.73 912.42 946.41 956.31 C 977.83 1050.26 920.76 1135.10 886.73 1124.87 C 864.99 1118.33 858.82 1092.42 853.64 1069.26 C 843.15 1022.37 808.50 991.72 762.66 991.72 C 723.73 991.72 690.39 1016 676.90 1050.19 C 676.84 1050.14 633.11 1165.42 572.53 1203.90 C 514.89 1240.51 436.20 1232.55 436.20 1232.55 C 436.20 1232.55 456.57 1424.87 457.51 1433.30 C 487.68 1424.08 541.66 1400.58 605.65 1303.92 C 633.32 1262.12 653.77 1223.28 670.81 1176.87 C 682.00 1146.39 693.01 1111.98 701.21 1081.60 C 709.78 1049.86 729.52 1022.39 762.66 1022.39 C 796.56 1022.39 816.94 1047.79 826.83 1083.01 C 838.25 1123.69 866.67 1188.53 904.09 1202.09 C 963.23 1223.51 1029.31 1179.86 1061.05 1115.5 C 1110.33 1015.55 1087.74 909.83 1087.74 909.83 C 1087.74 909.83 957.39 861.94 872.08 830.49 "/><path fill-rule="nonzero" d="M 759.38 971.51 C 791.62 971.51 817.75 943.98 817.75 910.01 C 817.75 876.04 791.62 848.51 759.38 848.51 C 727.14 848.51 701.00 876.04 701.00 910.01 C 701.00 943.98 727.14 971.51 759.38 971.51 "/><path fill-rule="nonzero" d="M 1213.41 1287.98 C 1209.76 1291.91 1203.74 1293.87 1195.33 1293.87 L 1171.78 1293.87 L 1171.78 1251.39 L 1195.33 1251.39 C 1203.74 1251.39 1209.76 1253.25 1213.41 1256.96 C 1217.06 1260.68 1218.88 1265.83 1218.88 1272.42 C 1218.88 1278.87 1217.06 1284.05 1213.41 1287.98 M 1227.29 1231.95 C 1219.30 1227.82 1209.28 1225.75 1197.22 1225.75 L 1140.25 1225.75 L 1140.25 1372.92 L 1171.78 1372.92 L 1171.78 1319.09 L 1197.22 1319.09 C 1209.84 1319.09 1220.07 1316.89 1227.92 1312.47 C 1235.77 1308.06 1241.58 1302.31 1245.37 1295.23 C 1249.16 1288.16 1251.05 1280.62 1251.05 1272.63 C 1251.05 1263.52 1249.08 1255.5 1245.16 1248.55 C 1241.24 1241.62 1235.28 1236.08 1227.29 1231.95 "/><path fill-rule="nonzero" d="M 1304.03 1274 C 1307.39 1266.92 1312.16 1261.45 1318.33 1257.60 C 1324.49 1253.74 1331.71 1251.82 1339.98 1251.82 C 1348.53 1251.82 1355.86 1253.74 1361.95 1257.60 C 1368.05 1261.45 1372.78 1266.92 1376.15 1274 C 1379.51 1281.08 1381.19 1289.52 1381.19 1299.33 C 1381.19 1309.14 1379.51 1317.59 1376.15 1324.67 C 1372.78 1331.75 1368.05 1337.25 1361.95 1341.17 C 1355.86 1345.10 1348.53 1347.06 1339.98 1347.06 C 1331.71 1347.06 1324.49 1345.10 1318.33 1341.17 C 1312.16 1337.25 1307.39 1331.75 1304.03 1324.67 C 1300.66 1317.59 1298.99 1309.14 1298.99 1299.33 C 1298.99 1289.52 1300.66 1281.08 1304.03 1274 M 1301.93 1365.77 C 1312.86 1372.22 1325.55 1375.44 1339.98 1375.44 C 1354.42 1375.44 1367.14 1372.22 1378.14 1365.77 C 1389.14 1359.33 1397.76 1350.39 1404.00 1338.97 C 1410.24 1327.54 1413.36 1314.33 1413.36 1299.33 C 1413.36 1284.33 1410.24 1271.12 1404.00 1259.70 C 1397.76 1248.28 1389.14 1239.34 1378.14 1232.89 C 1367.14 1226.45 1354.42 1223.22 1339.98 1223.22 C 1325.55 1223.22 1312.86 1226.45 1301.93 1232.89 C 1291 1239.34 1282.41 1248.28 1276.17 1259.70 C 1269.93 1271.12 1266.82 1284.33 1266.82 1299.33 C 1266.82 1314.33 1269.93 1327.54 1276.17 1338.97 C 1282.41 1350.39 1291 1359.33 1301.93 1365.77 "/><path fill-rule="nonzero" d="M 1470.49 1316.36 L 1489.47 1261.28 L 1508.46 1316.36 Z M 1471.60 1225.75 L 1417.99 1372.92 L 1451 1372.92 L 1462.08 1340.75 L 1516.86 1340.75 L 1527.95 1372.92 L 1561.17 1372.92 L 1507.55 1225.75 Z M 1471.60 1225.75 "/><path fill-rule="nonzero" d="M 1652.31 1287.98 C 1648.60 1291.76 1642.81 1293.66 1634.96 1293.66 L 1611.21 1293.66 L 1611.21 1252.03 L 1634.96 1252.03 C 1642.95 1252.03 1648.77 1253.89 1652.42 1257.60 C 1656.06 1261.31 1657.88 1266.32 1657.88 1272.63 C 1657.88 1279.08 1656.02 1284.19 1652.31 1287.98 M 1667.14 1310.05 C 1674.98 1305.85 1680.76 1300.32 1684.48 1293.44 C 1688.19 1286.58 1690.05 1279.22 1690.05 1271.37 C 1690.05 1262.96 1688.12 1255.32 1684.27 1248.45 C 1680.41 1241.58 1674.56 1236.08 1666.71 1231.95 C 1658.86 1227.82 1648.91 1225.75 1636.86 1225.75 L 1579.67 1225.75 L 1579.67 1372.92 L 1611.21 1372.92 L 1611.21 1316.36 L 1629.51 1316.36 L 1655.57 1372.92 L 1691.31 1372.92 L 1661.85 1312.41 C 1663.70 1311.71 1665.48 1310.94 1667.14 1310.05 "/><path fill-rule="nonzero" d="M 1748.50 1372.92 L 1780.25 1372.92 L 1780.25 1251.19 L 1822.92 1251.19 L 1822.92 1225.75 L 1705.82 1225.75 L 1705.82 1251.19 L 1748.50 1251.19 Z M 1748.50 1372.92 "/><path fill-rule="nonzero" d="M 1870.87 1212.18 C 1876.05 1214.92 1882.08 1216.28 1888.94 1216.28 C 1895.81 1216.28 1901.80 1214.95 1906.92 1212.29 C 1912.04 1209.63 1916.07 1205.74 1919.01 1200.62 C 1921.96 1195.50 1923.43 1189.37 1923.43 1182.22 L 1923.43 1178.44 L 1907.03 1178.44 C 1907.03 1182.92 1905.73 1186.46 1903.14 1189.05 C 1900.55 1191.65 1895.81 1192.94 1888.94 1192.94 C 1882.08 1192.94 1877.35 1191.65 1874.75 1189.05 C 1872.16 1186.46 1870.87 1182.92 1870.87 1178.44 L 1854.68 1178.44 L 1854.68 1182.22 C 1854.68 1189.37 1856.07 1195.47 1858.88 1200.51 C 1861.68 1205.56 1865.68 1209.45 1870.87 1212.18 "/><path fill-rule="nonzero" d="M 1888.74 1261.28 L 1907.72 1316.36 L 1869.75 1316.36 Z M 1861.35 1340.75 L 1916.13 1340.75 L 1927.21 1372.92 L 1960.43 1372.92 L 1906.82 1225.75 L 1870.87 1225.75 L 1817.25 1372.92 L 1850.26 1372.92 Z M 1861.35 1340.75 "/><path fill-rule="nonzero" d="M 1182.19 1451.76 C 1188.01 1447.84 1195.05 1445.87 1203.32 1445.87 C 1212.01 1445.87 1219.09 1447.94 1224.56 1452.07 C 1230.02 1456.21 1233.60 1461.99 1235.28 1469.42 L 1269.76 1469.42 C 1267.10 1452.88 1259.95 1440.06 1248.32 1430.95 C 1236.68 1421.84 1221.82 1417.28 1203.74 1417.28 C 1189.03 1417.28 1176.30 1420.54 1165.58 1427.06 C 1154.86 1433.57 1146.62 1442.55 1140.88 1453.97 C 1135.13 1465.39 1132.26 1478.67 1132.26 1493.81 C 1132.26 1508.67 1135.13 1521.81 1140.88 1533.23 C 1146.62 1544.66 1154.86 1553.56 1165.58 1559.94 C 1176.30 1566.32 1189.03 1569.50 1203.74 1569.50 C 1221.82 1569.50 1236.68 1565.05 1248.32 1556.15 C 1259.95 1547.25 1267.10 1535.02 1269.76 1519.46 L 1235.28 1519.46 C 1233.60 1526.47 1230.02 1531.83 1224.56 1535.55 C 1219.09 1539.26 1212.01 1541.12 1203.32 1541.12 C 1195.05 1541.12 1188.01 1539.19 1182.19 1535.33 C 1176.37 1531.48 1171.96 1526.01 1168.94 1518.94 C 1165.93 1511.86 1164.42 1503.48 1164.42 1493.81 C 1164.42 1483.86 1165.93 1475.35 1168.94 1468.27 C 1171.96 1461.19 1176.37 1455.69 1182.19 1451.76 "/><path fill-rule="nonzero" d="M 1335.08 1510.42 L 1354.07 1455.34 L 1373.05 1510.42 Z M 1336.20 1419.80 L 1282.58 1566.98 L 1315.59 1566.98 L 1326.68 1534.81 L 1381.46 1534.81 L 1392.55 1566.98 L 1425.77 1566.98 L 1372.15 1419.80 Z M 1336.20 1419.80 "/><path fill-rule="nonzero" d="M 1516.91 1482.04 C 1513.19 1485.82 1507.41 1487.71 1499.56 1487.71 L 1475.80 1487.71 L 1475.80 1446.08 L 1499.56 1446.08 C 1507.55 1446.08 1513.37 1447.94 1517.01 1451.66 C 1520.66 1455.37 1522.48 1460.38 1522.48 1466.69 C 1522.48 1473.14 1520.62 1478.25 1516.91 1482.04 M 1531.73 1504.12 C 1539.58 1499.91 1545.36 1494.37 1549.08 1487.50 C 1552.79 1480.64 1554.65 1473.28 1554.65 1465.43 C 1554.65 1457.02 1552.72 1449.38 1548.87 1442.51 C 1545.01 1435.64 1539.16 1430.14 1531.31 1426.01 C 1523.46 1421.87 1513.51 1419.80 1501.45 1419.80 L 1444.27 1419.80 L 1444.27 1566.98 L 1475.80 1566.98 L 1475.80 1510.42 L 1494.10 1510.42 L 1520.17 1566.98 L 1555.91 1566.98 L 1526.44 1506.47 C 1528.30 1505.77 1530.08 1505.00 1531.73 1504.12 "/><path fill-rule="nonzero" d="M 1570.42 1445.24 L 1613.10 1445.24 L 1613.10 1566.98 L 1644.85 1566.98 L 1644.85 1445.24 L 1687.52 1445.24 L 1687.52 1419.80 L 1570.42 1419.80 Z M 1570.42 1445.24 "/><path fill-rule="nonzero" d="M 1706.87 1566.98 L 1805.47 1566.98 L 1805.47 1541.54 L 1738.40 1541.54 L 1738.40 1504.32 L 1799.16 1504.32 L 1799.16 1479.93 L 1738.40 1479.93 L 1738.40 1445.25 L 1805.47 1445.25 L 1805.47 1419.80 L 1706.87 1419.80 Z M 1706.87 1566.98 "/><path fill-rule="nonzero" d="M 1873.11 1510.42 L 1892.10 1455.34 L 1911.08 1510.42 Z M 1910.18 1419.80 L 1874.23 1419.80 L 1820.61 1566.98 L 1853.62 1566.98 L 1864.71 1534.81 L 1919.49 1534.81 L 1930.57 1566.98 L 1963.79 1566.98 Z M 1910.18 1419.80 "/><path fill-rule="nonzero" d="M 1181.48 1154.97 C 1178.70 1156.25 1175.41 1156.88 1171.58 1156.88 C 1167.21 1156.88 1163.50 1156.04 1160.45 1154.35 C 1157.40 1152.67 1155.06 1150.40 1153.42 1147.53 C 1151.78 1144.66 1150.96 1141.50 1150.96 1138.04 L 1136.62 1138.04 C 1136.62 1144.14 1138.08 1149.46 1141 1154.01 C 1143.91 1158.57 1148.00 1162.09 1153.28 1164.60 C 1158.56 1167.10 1164.66 1168.35 1171.58 1168.35 C 1178.86 1168.35 1184.92 1167.05 1189.75 1164.46 C 1194.57 1161.87 1198.21 1158.52 1200.67 1154.42 C 1203.13 1150.33 1204.35 1145.91 1204.35 1141.18 C 1204.35 1135.71 1203.28 1131.23 1201.15 1127.73 C 1199.01 1124.23 1196.07 1121.35 1192.34 1119.12 C 1188.60 1116.89 1184.42 1115.01 1179.78 1113.46 C 1175.95 1112.18 1172.45 1111.02 1169.26 1109.98 C 1166.07 1108.93 1163.32 1107.77 1161.00 1106.49 C 1158.68 1105.22 1156.88 1103.69 1155.60 1101.92 C 1154.33 1100.14 1153.69 1097.80 1153.69 1094.89 C 1153.69 1091.97 1154.40 1089.47 1155.81 1087.37 C 1157.22 1085.28 1159.16 1083.69 1161.61 1082.60 C 1164.07 1081.50 1166.85 1081.00 1169.94 1081.09 C 1173.67 1081.09 1176.82 1081.84 1179.37 1083.35 C 1181.91 1084.85 1183.82 1086.78 1185.10 1089.15 C 1186.37 1091.52 1187.01 1093.93 1187.01 1096.39 L 1201.49 1096.39 C 1201.40 1091.02 1200.03 1086.33 1197.39 1082.32 C 1194.75 1078.32 1191.13 1075.18 1186.53 1072.90 C 1181.94 1070.63 1176.50 1069.49 1170.22 1069.49 C 1164.03 1069.49 1158.61 1070.60 1153.96 1072.83 C 1149.32 1075.06 1145.75 1078.16 1143.25 1082.12 C 1140.74 1086.08 1139.49 1090.75 1139.49 1096.12 C 1139.49 1102.40 1141.33 1107.5 1145.02 1111.41 C 1148.71 1115.32 1154.33 1118.56 1161.89 1121.10 C 1165.62 1122.29 1169.21 1123.45 1172.67 1124.58 C 1176.13 1125.73 1179.14 1127.00 1181.69 1128.41 C 1184.23 1129.82 1186.26 1131.60 1187.76 1133.73 C 1189.26 1135.87 1190.02 1138.63 1190.02 1142 C 1190.02 1144.91 1189.29 1147.48 1187.83 1149.71 C 1186.37 1151.94 1184.26 1153.69 1181.48 1154.97 "/><path fill-rule="nonzero" d="M 1280.96 1155.52 L 1234.26 1155.52 L 1234.26 1123.83 L 1276.86 1123.83 L 1276.86 1112.91 L 1234.26 1112.91 L 1234.26 1082.32 L 1280.96 1082.32 L 1280.96 1071.12 L 1220.60 1071.12 L 1220.60 1166.71 L 1280.96 1166.71 Z M 1280.96 1155.52 "/></g></symbol><symbol id="emblem" viewBox="870 830 660 741"><g fill="currentColor"><path fill-rule="nonzero" d="M 1310.54 1533.97 C 1298.5 1513.89 1286.87 1491.12 1256.42 1454.37 C 1234.19 1427.55 1216.62 1411.80 1207.89 1404.64 C 1222.08 1270.19 1221.35 1090.39 1217.10 1056.43 C 1224.98 1059.67 1231.50 1066.65 1235.72 1076.14 C 1247.46 1102.54 1258.19 1129.74 1272.64 1183.5 C 1286.95 1236.78 1293.68 1301.15 1298.89 1334.99 C 1305.85 1380.13 1311.46 1475.93 1310.54 1533.97 M 1201.54 1364.69 C 1193.17 1432.75 1174.27 1498.53 1160.83 1538.41 C 1146.14 1516.36 1105.56 1441.39 1089.24 1432.09 C 1099.53 1416.37 1108.58 1401.20 1115.07 1387.70 C 1188.32 1235.08 1193.10 1083.48 1196 1051.85 C 1197.76 1051.62 1196.21 1051.71 1198.01 1051.71 C 1204.63 1051.71 1209.66 1052.74 1215.39 1055.60 C 1217.37 1077.90 1213.52 1267.28 1201.54 1364.69 M 1001.92 1510.74 L 1001.93 1510.75 L 1001.93 1510.75 C 1009.08 1515.04 1016.36 1519.12 1023.78 1523 C 1043.87 1496.16 1068.75 1463.33 1088.90 1432.61 C 1103.40 1441.43 1151.29 1565.16 1151.25 1565.27 C 1160.63 1566.77 1170.12 1567.96 1179.69 1568.83 C 1188.04 1536.87 1198.27 1487.93 1206.34 1418.67 C 1206.81 1414.64 1207.26 1410.55 1207.70 1406.43 C 1222.99 1418.88 1245.26 1448.38 1249.33 1454.05 C 1275.20 1490.08 1296.88 1541.50 1304.89 1561.63 C 1305.89 1561.42 1306.88 1561.19 1307.88 1560.98 C 1308.98 1560.74 1310.02 1560.51 1311.03 1560.29 C 1311.06 1560.28 1311.09 1560.28 1311.12 1560.27 C 1317.33 1558.91 1322.21 1557.80 1328.81 1555.96 C 1331.89 1516 1329.20 1464.60 1324.23 1422.61 C 1300.32 1220.69 1269.68 1135.95 1242.84 1072.25 C 1235.20 1054.13 1216.82 1043.66 1197.53 1043.66 C 1179.59 1043.66 1162.90 1053.33 1153.96 1068.91 L 1153.97 1068.91 C 1153.96 1068.92 1153.93 1068.95 1153.93 1068.95 C 1145.76 1085.97 1142.36 1108.56 1129.97 1147.97 C 1116.56 1190.61 1095.76 1242.5 1072.43 1283.29 C 1011.01 1390.66 948.21 1437.74 929.10 1455.37 C 934.92 1460.89 940.91 1466.23 947.05 1471.41 C 967.58 1451.42 1033.24 1374.67 1078.42 1292.25 C 1136.69 1185.96 1150.04 1099.99 1161.03 1072.89 C 1164.75 1066.43 1169.02 1061.78 1175.26 1058.13 C 1171.89 1075.35 1142.26 1227.32 1110.63 1291.14 C 1073.94 1365.15 999.89 1459.39 971.25 1490.41 C 974.13 1492.5 977.03 1494.55 979.96 1496.57 C 1006.96 1466.83 1072.26 1381.49 1105.63 1319.44 C 1148.92 1238.97 1173.63 1075.64 1176.38 1057.5 C 1181.03 1054.79 1187.92 1052.78 1193.33 1052.00 C 1189.75 1089.10 1169.50 1282.10 1096.20 1393.81 C 1066.89 1438.47 1032.53 1477.30 1007.07 1505.14 "/><path fill-rule="nonzero" d="M 1523.18 910.51 C 1523.18 910.51 1392.83 862.61 1307.53 831.16 C 1341.51 871.03 1367.17 913.10 1381.85 956.98 C 1413.28 1050.94 1356.21 1135.78 1322.17 1125.54 C 1300.43 1119.00 1294.27 1093.10 1289.08 1069.94 C 1278.59 1023.04 1243.94 992.40 1198.10 992.40 C 1159.17 992.40 1125.83 1016.67 1112.35 1050.87 C 1112.28 1050.82 1068.56 1166.10 1007.97 1204.57 C 950.33 1241.19 871.64 1233.23 871.64 1233.23 C 871.64 1233.23 892.01 1425.54 892.95 1433.98 C 923.12 1424.75 977.10 1401.25 1041.09 1304.59 C 1068.76 1262.80 1089.22 1223.95 1106.26 1177.55 C 1117.45 1147.06 1128.45 1112.66 1136.66 1082.27 C 1145.22 1050.54 1164.96 1023.07 1198.10 1023.07 C 1232.00 1023.07 1252.38 1048.47 1262.27 1083.69 C 1273.69 1124.37 1302.11 1189.21 1339.53 1202.76 C 1398.67 1224.19 1464.76 1180.53 1496.49 1116.17 C 1545.77 1016.22 1523.18 910.51 1523.18 910.51 "/><path fill-rule="nonzero" d="M 1194.82 972.19 C 1227.06 972.19 1253.20 944.65 1253.20 910.69 C 1253.20 876.72 1227.06 849.18 1194.82 849.18 C 1162.58 849.18 1136.44 876.72 1136.44 910.69 C 1136.44 944.65 1162.58 972.19 1194.82 972.19 "/></g></symbol><symbol id="logo-s" viewBox="782 627 836 1147"><g fill="currentColor"><path fill-rule="nonzero" d="M 865.38 1490.07 C 861.74 1494 855.71 1495.96 847.30 1495.96 L 823.75 1495.96 L 823.75 1453.48 L 847.30 1453.48 C 855.71 1453.48 861.74 1455.34 865.38 1459.05 C 869.03 1462.77 870.85 1467.92 870.85 1474.51 C 870.85 1480.96 869.03 1486.14 865.38 1490.07 M 879.26 1434.04 C 871.27 1429.90 861.25 1427.83 849.19 1427.83 L 792.22 1427.83 L 792.22 1575.01 L 823.75 1575.01 L 823.75 1521.18 L 849.19 1521.18 C 861.81 1521.18 872.04 1518.98 879.89 1514.56 C 887.74 1510.15 893.56 1504.40 897.34 1497.32 C 901.13 1490.25 903.02 1482.71 903.02 1474.72 C 903.02 1465.61 901.05 1457.58 897.13 1450.64 C 893.21 1443.71 887.25 1438.17 879.26 1434.04 "/><path fill-rule="nonzero" d="M 956.00 1476.08 C 959.36 1469.01 964.13 1463.54 970.30 1459.69 C 976.46 1455.83 983.68 1453.91 991.95 1453.91 C 1000.50 1453.91 1007.83 1455.83 1013.92 1459.69 C 1020.02 1463.54 1024.75 1469.01 1028.12 1476.08 C 1031.48 1483.17 1033.16 1491.61 1033.16 1501.42 C 1033.16 1511.23 1031.48 1519.68 1028.12 1526.76 C 1024.75 1533.84 1020.02 1539.34 1013.92 1543.26 C 1007.83 1547.19 1000.50 1549.15 991.95 1549.15 C 983.68 1549.15 976.46 1547.19 970.30 1543.26 C 964.13 1539.34 959.36 1533.84 956.00 1526.76 C 952.64 1519.68 950.96 1511.23 950.96 1501.42 C 950.96 1491.61 952.64 1483.17 956.00 1476.08 M 953.90 1567.86 C 964.83 1574.31 977.51 1577.53 991.95 1577.53 C 1006.39 1577.53 1019.11 1574.31 1030.11 1567.86 C 1041.12 1561.42 1049.74 1552.48 1055.98 1541.06 C 1062.21 1529.63 1065.33 1516.42 1065.33 1501.42 C 1065.33 1486.42 1062.21 1473.21 1055.98 1461.79 C 1049.74 1450.37 1041.12 1441.43 1030.11 1434.98 C 1019.11 1428.53 1006.39 1425.31 991.95 1425.31 C 977.51 1425.31 964.83 1428.53 953.90 1434.98 C 942.96 1441.43 934.38 1450.37 928.14 1461.79 C 921.90 1473.21 918.78 1486.42 918.78 1501.42 C 918.78 1516.42 921.90 1529.63 928.14 1541.06 C 934.38 1552.48 942.96 1561.42 953.90 1567.86 "/><path fill-rule="nonzero" d="M 1122.46 1518.45 L 1141.44 1463.37 L 1160.43 1518.45 Z M 1123.57 1427.83 L 1069.96 1575.01 L 1102.97 1575.01 L 1114.05 1542.84 L 1168.83 1542.84 L 1179.92 1575.01 L 1213.14 1575.01 L 1159.52 1427.83 Z M 1123.57 1427.83 "/><path fill-rule="nonzero" d="M 1304.28 1490.07 C 1300.57 1493.85 1294.78 1495.75 1286.93 1495.75 L 1263.17 1495.75 L 1263.17 1454.12 L 1286.93 1454.12 C 1294.92 1454.12 1300.74 1455.98 1304.39 1459.69 C 1308.03 1463.40 1309.85 1468.41 1309.85 1474.72 C 1309.85 1481.17 1308 1486.28 1304.28 1490.07 M 1319.10 1512.14 C 1326.95 1507.94 1332.73 1502.41 1336.45 1495.53 C 1340.16 1488.67 1342.02 1481.31 1342.02 1473.46 C 1342.02 1465.05 1340.09 1457.41 1336.24 1450.54 C 1332.38 1443.67 1326.53 1438.17 1318.68 1434.04 C 1310.83 1429.90 1300.88 1427.83 1288.83 1427.83 L 1231.64 1427.83 L 1231.64 1575.01 L 1263.17 1575.01 L 1263.17 1518.45 L 1281.48 1518.45 L 1307.54 1575.01 L 1343.28 1575.01 L 1313.82 1514.50 C 1315.67 1513.80 1317.45 1513.03 1319.10 1512.14 "/><path fill-rule="nonzero" d="M 1400.47 1575.01 L 1432.22 1575.01 L 1432.22 1453.28 L 1474.90 1453.28 L 1474.90 1427.83 L 1357.79 1427.83 L 1357.79 1453.28 L 1400.47 1453.28 Z M 1400.47 1575.01 "/><path fill-rule="nonzero" d="M 1540.92 1395.03 C 1534.05 1395.03 1529.32 1393.74 1526.73 1391.14 C 1524.13 1388.55 1522.83 1385.01 1522.83 1380.53 L 1506.65 1380.53 L 1506.65 1384.31 C 1506.65 1391.46 1508.05 1397.56 1510.85 1402.60 C 1513.66 1407.65 1517.65 1411.54 1522.83 1414.27 C 1528.02 1417.01 1534.05 1418.37 1540.92 1418.37 C 1547.78 1418.37 1553.78 1417.04 1558.89 1414.38 C 1564.01 1411.72 1568.04 1407.83 1570.98 1402.71 C 1573.93 1397.59 1575.40 1391.46 1575.40 1384.31 L 1575.40 1380.53 L 1559.00 1380.53 C 1559.00 1385.01 1557.70 1388.55 1555.11 1391.14 C 1552.51 1393.74 1547.78 1395.03 1540.92 1395.03 "/><path fill-rule="nonzero" d="M 1540.71 1463.37 L 1559.69 1518.45 L 1521.72 1518.45 Z M 1513.32 1542.84 L 1568.10 1542.84 L 1579.18 1575.01 L 1612.40 1575.01 L 1558.79 1427.83 L 1522.83 1427.83 L 1469.22 1575.01 L 1502.23 1575.01 Z M 1513.32 1542.84 "/><path fill-rule="nonzero" d="M 834.16 1653.85 C 839.98 1649.93 847.02 1647.96 855.29 1647.96 C 863.98 1647.96 871.06 1650.03 876.53 1654.16 C 882 1658.30 885.57 1664.08 887.25 1671.51 L 921.73 1671.51 C 919.07 1654.97 911.92 1642.15 900.29 1633.04 C 888.65 1623.93 873.80 1619.37 855.71 1619.37 C 841 1619.37 828.27 1622.63 817.55 1629.15 C 806.83 1635.66 798.59 1644.64 792.85 1656.06 C 787.10 1667.48 784.23 1680.76 784.23 1695.90 C 784.23 1710.76 787.10 1723.90 792.85 1735.32 C 798.59 1746.75 806.83 1755.65 817.55 1762.03 C 828.27 1768.41 841 1771.59 855.71 1771.59 C 873.80 1771.59 888.65 1767.14 900.29 1758.24 C 911.92 1749.34 919.07 1737.11 921.73 1721.55 L 887.25 1721.55 C 885.57 1728.56 882 1733.92 876.53 1737.64 C 871.06 1741.35 863.98 1743.21 855.29 1743.21 C 847.02 1743.21 839.98 1741.28 834.16 1737.42 C 828.34 1733.57 823.93 1728.10 820.92 1721.03 C 817.90 1713.95 816.40 1705.57 816.40 1695.90 C 816.40 1685.95 817.90 1677.44 820.92 1670.36 C 823.93 1663.28 828.34 1657.78 834.16 1653.85 "/><path fill-rule="nonzero" d="M 987.06 1712.51 L 1006.04 1657.42 L 1025.03 1712.51 Z M 988.17 1621.89 L 934.56 1769.07 L 967.57 1769.07 L 978.65 1736.90 L 1033.43 1736.90 L 1044.52 1769.07 L 1077.74 1769.07 L 1024.12 1621.89 Z M 988.17 1621.89 "/><path fill-rule="nonzero" d="M 1168.88 1684.13 C 1165.16 1687.91 1159.38 1689.80 1151.53 1689.80 L 1127.78 1689.80 L 1127.78 1648.17 L 1151.53 1648.17 C 1159.52 1648.17 1165.34 1650.03 1168.98 1653.75 C 1172.63 1657.46 1174.45 1662.47 1174.45 1668.78 C 1174.45 1675.23 1172.59 1680.34 1168.88 1684.13 M 1183.70 1706.20 C 1191.55 1702 1197.33 1696.46 1201.05 1689.59 C 1204.76 1682.73 1206.62 1675.37 1206.62 1667.52 C 1206.62 1659.11 1204.69 1651.47 1200.83 1644.60 C 1196.98 1637.73 1191.13 1632.23 1183.28 1628.10 C 1175.43 1623.96 1165.48 1621.89 1153.42 1621.89 L 1096.24 1621.89 L 1096.24 1769.07 L 1127.78 1769.07 L 1127.78 1712.51 L 1146.08 1712.51 L 1172.14 1769.07 L 1207.88 1769.07 L 1178.42 1708.56 C 1180.27 1707.86 1182.05 1707.09 1183.70 1706.20 "/><path fill-rule="nonzero" d="M 1222.39 1647.33 L 1265.07 1647.33 L 1265.07 1769.07 L 1296.82 1769.07 L 1296.82 1647.33 L 1339.5 1647.33 L 1339.5 1621.89 L 1222.39 1621.89 Z M 1222.39 1647.33 "/><path fill-rule="nonzero" d="M 1358.83 1769.07 L 1457.44 1769.07 L 1457.44 1743.63 L 1390.37 1743.63 L 1390.37 1706.41 L 1451.14 1706.41 L 1451.14 1682.02 L 1390.37 1682.02 L 1390.37 1647.33 L 1457.44 1647.33 L 1457.44 1621.89 L 1358.83 1621.89 Z M 1358.83 1769.07 "/><path fill-rule="nonzero" d="M 1525.08 1712.51 L 1544.07 1657.42 L 1563.05 1712.51 Z M 1562.15 1621.89 L 1526.19 1621.89 L 1472.58 1769.07 L 1505.59 1769.07 L 1516.68 1736.90 L 1571.46 1736.90 L 1582.54 1769.07 L 1615.76 1769.07 Z M 1562.15 1621.89 "/><path fill-rule="nonzero" d="M 833.45 1357.06 C 830.67 1358.33 827.37 1358.97 823.55 1358.97 C 819.18 1358.97 815.47 1358.13 812.42 1356.44 C 809.37 1354.76 807.03 1352.49 805.39 1349.62 C 803.75 1346.75 802.93 1343.59 802.93 1340.12 L 788.59 1340.12 C 788.59 1346.23 790.05 1351.55 792.96 1356.10 C 795.88 1360.66 799.97 1364.18 805.25 1366.69 C 810.53 1369.19 816.64 1370.44 823.55 1370.44 C 830.83 1370.44 836.89 1369.14 841.71 1366.55 C 846.54 1363.96 850.18 1360.61 852.64 1356.51 C 855.10 1352.42 856.33 1348.00 856.33 1343.27 C 856.33 1337.80 855.25 1333.32 853.12 1329.82 C 850.98 1326.32 848.04 1323.44 844.31 1321.21 C 840.57 1318.98 836.39 1317.09 831.75 1315.55 C 827.92 1314.27 824.42 1313.11 821.23 1312.07 C 818.05 1311.02 815.29 1309.86 812.97 1308.58 C 810.65 1307.31 808.85 1305.78 807.58 1304.01 C 806.30 1302.23 805.66 1299.89 805.66 1296.98 C 805.66 1294.06 806.37 1291.56 807.78 1289.46 C 809.19 1287.37 811.13 1285.78 813.58 1284.69 C 816.04 1283.59 818.82 1283.09 821.91 1283.18 C 825.65 1283.18 828.79 1283.94 831.33 1285.44 C 833.88 1286.94 835.80 1288.87 837.07 1291.24 C 838.35 1293.61 838.98 1296.02 838.98 1298.48 L 853.46 1298.48 C 853.37 1293.11 852.00 1288.42 849.36 1284.41 C 846.72 1280.41 843.10 1277.27 838.51 1274.99 C 833.91 1272.71 828.47 1271.58 822.19 1271.58 C 816 1271.58 810.58 1272.69 805.94 1274.92 C 801.30 1277.15 797.72 1280.25 795.22 1284.21 C 792.71 1288.17 791.46 1292.83 791.46 1298.21 C 791.46 1304.49 793.30 1309.58 796.99 1313.50 C 800.68 1317.41 806.30 1320.65 813.86 1323.19 C 817.59 1324.38 821.18 1325.54 824.64 1326.67 C 828.10 1327.82 831.11 1329.09 833.66 1330.50 C 836.21 1331.91 838.23 1333.69 839.73 1335.82 C 841.24 1337.96 841.99 1340.72 841.99 1344.08 C 841.99 1347.00 841.26 1349.57 839.80 1351.80 C 838.35 1354.03 836.23 1355.78 833.45 1357.06 "/><path fill-rule="nonzero" d="M 932.93 1357.60 L 886.23 1357.60 L 886.23 1325.92 L 928.83 1325.92 L 928.83 1315.00 L 886.23 1315.00 L 886.23 1284.41 L 932.93 1284.41 L 932.93 1273.21 L 872.57 1273.21 L 872.57 1368.80 L 932.93 1368.80 Z M 932.93 1357.60 "/><path fill-rule="nonzero" d="M 1202.48 1184.94 C 1275.74 1032.32 1280.52 880.71 1283.41 849.08 C 1285.17 848.85 1283.62 848.94 1285.42 848.94 C 1292.05 848.94 1297.07 849.97 1302.80 852.83 C 1304.78 875.14 1300.94 1064.51 1288.96 1161.93 C 1280.58 1229.99 1261.69 1295.77 1248.25 1335.64 C 1233.55 1313.59 1192.98 1238.62 1176.66 1229.33 C 1186.94 1213.61 1196.00 1198.44 1202.48 1184.94 M 1323.13 873.38 C 1334.88 899.77 1345.61 926.98 1360.05 980.73 C 1374.37 1034.02 1381.09 1098.39 1386.31 1132.23 C 1393.26 1177.36 1398.88 1273.17 1397.96 1331.20 C 1385.91 1311.13 1374.29 1288.36 1343.83 1251.60 C 1321.61 1224.78 1304.03 1209.03 1295.31 1201.87 C 1309.5 1067.43 1308.76 887.63 1304.51 853.67 C 1312.39 856.91 1318.91 863.89 1323.13 873.38 M 1089.34 1307.98 L 1089.34 1307.99 L 1089.35 1307.98 C 1096.49 1312.28 1103.78 1316.36 1111.19 1320.23 C 1131.29 1293.39 1156.17 1260.57 1176.32 1229.84 C 1190.81 1238.66 1238.71 1362.39 1238.66 1362.51 C 1248.04 1364.01 1257.53 1365.19 1267.11 1366.06 C 1275.46 1334.11 1285.69 1285.17 1293.75 1215.90 C 1294.22 1211.87 1294.67 1207.79 1295.12 1203.67 C 1310.41 1216.11 1332.67 1245.61 1336.74 1251.28 C 1362.62 1287.31 1384.29 1338.73 1392.30 1358.86 C 1393.30 1358.65 1394.30 1358.43 1395.29 1358.21 C 1396.39 1357.97 1397.43 1357.75 1398.44 1357.52 C 1398.48 1357.52 1398.51 1357.51 1398.54 1357.50 C 1404.75 1356.15 1409.62 1355.04 1416.22 1353.20 C 1419.31 1313.23 1416.62 1261.83 1411.64 1219.84 C 1387.74 1017.92 1357.09 933.19 1330.26 869.49 C 1322.62 851.36 1304.23 840.89 1284.94 840.89 C 1267.00 840.89 1250.31 850.57 1241.37 866.14 L 1241.39 866.15 C 1241.37 866.16 1241.34 866.18 1241.34 866.18 C 1233.17 883.20 1229.78 905.79 1217.38 945.21 C 1203.98 987.85 1183.17 1039.73 1159.84 1080.52 C 1098.43 1187.90 1035.63 1234.97 1016.51 1252.60 C 1022.33 1258.12 1028.33 1263.47 1034.46 1268.65 C 1055 1248.66 1120.65 1171.91 1165.83 1089.49 C 1224.10 983.20 1237.45 897.23 1248.44 870.12 C 1252.16 863.67 1256.44 859.01 1262.67 855.36 C 1259.30 872.59 1229.67 1024.55 1198.04 1088.37 C 1161.36 1162.39 1087.30 1256.62 1058.67 1287.64 C 1061.54 1289.73 1064.44 1291.79 1067.37 1293.81 C 1094.37 1264.07 1159.67 1178.72 1193.05 1116.67 C 1236.33 1036.21 1261.04 872.88 1263.79 854.73 C 1268.44 852.02 1275.33 850.01 1280.75 849.24 C 1277.16 886.33 1256.92 1079.33 1183.61 1191.04 C 1154.30 1235.71 1119.94 1274.53 1094.48 1302.38 "/><path fill-rule="nonzero" d="M 1128.51 1101.83 C 1156.17 1060.03 1176.63 1021.19 1193.67 974.78 C 1204.86 944.30 1215.87 909.89 1224.07 879.51 C 1232.64 847.77 1252.37 820.30 1285.51 820.30 C 1319.42 820.30 1339.80 845.70 1349.69 880.92 C 1361.11 921.60 1389.53 986.44 1426.95 1000.00 C 1486.08 1021.42 1552.17 977.77 1583.91 913.41 C 1633.18 813.46 1610.60 707.75 1610.60 707.75 C 1610.60 707.75 1480.25 659.85 1394.94 628.40 C 1428.93 668.27 1454.58 710.33 1469.26 754.22 C 1500.69 848.17 1443.62 933.01 1409.59 922.78 C 1387.85 916.24 1381.68 890.33 1376.50 867.17 C 1366.01 820.28 1331.36 789.63 1285.51 789.63 C 1246.58 789.63 1213.25 813.91 1199.76 848.10 C 1199.70 848.05 1155.97 963.33 1095.39 1001.81 C 1037.75 1038.42 959.06 1030.46 959.06 1030.46 C 959.06 1030.46 979.42 1222.78 980.37 1231.22 C 1010.54 1221.98 1064.52 1198.49 1128.51 1101.83 "/><path fill-rule="nonzero" d="M 1282.24 769.42 C 1314.48 769.42 1340.62 741.89 1340.62 707.92 C 1340.62 673.95 1314.48 646.42 1282.24 646.42 C 1250 646.42 1223.86 673.95 1223.86 707.92 C 1223.86 741.89 1250 769.42 1282.24 769.42 "/></g></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5-10-6.5Z"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main" data-skip>Sari la conținut</a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-l">
+    <button class="ib" id="menu-open" aria-expanded="false" aria-controls="menu"><svg class="ico"><use href="#i-menu"/></svg><span class="t">Meniu</span></button>
+    <nav class="nav" aria-label="Colecții">
+      <a href="#colectie-genti">Genți</a>
+      <a href="#colectie-piele">Piele</a>
+      <a href="#colectie-bijuterii">Bijuterii</a>
+      <a href="#colectie-carti">Cărți</a>
+      <a href="#lookbook">Lookbook</a>
+    </nav>
+  </div>
+  <a class="logo" href="#acasa" aria-label="Se Poartă Cartea — acasă"><svg viewBox="0 0 1532 742" role="img" aria-hidden="true"><use href="#logo-h"/></svg></a>
+  <div class="hdr-r">
+    <button class="ib" id="search-open" aria-expanded="false" aria-controls="search"><svg class="ico"><use href="#i-search"/></svg><span class="t">Căutare</span></button>
+    <button class="ib" id="bag-open" aria-expanded="false" aria-controls="bag"><svg class="ico"><use href="#i-bag"/></svg><span class="t">Coș</span><span class="cnt" id="bag-count" aria-live="polite">0</span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Meniu" hidden>
+  <div class="menu-l">
+    <div class="menu-top">
+      <button class="ib" data-close><svg class="ico"><use href="#i-close"/></svg><span>Închide</span></button>
+      <a class="logo" href="#acasa" aria-label="Acasă"><svg viewBox="0 0 1532 742" aria-hidden="true"><use href="#logo-h"/></svg></a>
+    </div>
+    <ul class="mlinks" id="mlinks"></ul>
+    <div class="msub">
+      <a class="lnk" href="#lookbook">Lookbook</a>
+      <a class="lnk" href="#maison">Maison</a>
+      <a class="lnk" href="#colour-edit">Colour Edit</a>
+    </div>
+  </div>
+  <div class="menu-r" aria-hidden="true"><img id="menu-img" alt=""></div>
+</div>
+
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Căutare" hidden>
+  <div class="search-bar">
+    <svg class="ico"><use href="#i-search"/></svg>
+    <label class="sr" for="q">Caută în colecție</label>
+    <input id="q" type="search" placeholder="Caută: geantă, cercei, smarald…" autocomplete="off">
+    <button class="ib" data-close><svg class="ico"><use href="#i-close"/></svg><span class="sr">Închide căutarea</span></button>
+  </div>
+  <p class="label" id="q-status" aria-live="polite"></p>
+  <div class="grid" id="q-res" style="margin-top:20px"></div>
+</div>
+
+<aside class="bag" id="bag" role="dialog" aria-modal="true" aria-labelledby="bag-title" hidden>
+  <div class="bag-h"><h2 id="bag-title">Coșul tău</h2><button class="ib" data-close><svg class="ico"><use href="#i-close"/></svg><span class="sr">Închide coșul</span></button></div>
+  <div class="bag-list" id="bag-list"></div>
+  <div class="bag-f" id="bag-f"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="turn" aria-hidden="true"><i class="t1"></i><i class="t2"></i></div>
+
+<main id="main" tabindex="-1">
+<div id="v-home">
+
+  <section class="hero split" id="hero" aria-roledescription="carusel" aria-label="Campania Se Poartă Cartea">
+    <div class="hero-copy">
+      <h1 class="hero-h">Stilul<br>se citește.</h1>
+      <p class="hero-sub">Genți, bijuterii literare și obiecte pentru cei care poartă cartea cu ei.</p>
+      <div class="hero-cta"><a class="btn" href="#colectie-genti">Descoperă gențile</a><a class="lnk" href="#lookbook">Vezi lookbook-ul</a></div>
+      <div class="hero-ctrl"><div class="bars" id="bars"></div><button class="ib" id="hero-pp" aria-label="Oprește derularea"><svg class="ico"><use href="#i-pause"/></svg></button></div>
+    </div>
+    <div class="hero-media" id="hero-media"><div id="slides"></div><a class="hero-cap" id="hero-cap" href="#"></a></div>
+  </section>
+
+  <section class="band wrap state" aria-labelledby="st-h">
+    <div class="state-mark">
+      <svg class="reveal" id="reveal" viewBox="0 0 660 741" aria-hidden="true">
+        <defs><mask id="pages" maskUnits="userSpaceOnUse"><rect x="-1.0" y="0" width="84.5" height="741.0" fill="#fff" style="--i:0"/><rect x="81.5" y="0" width="84.5" height="741.0" fill="#fff" style="--i:1"/><rect x="164.0" y="0" width="84.5" height="741.0" fill="#fff" style="--i:2"/><rect x="246.5" y="0" width="84.5" height="741.0" fill="#fff" style="--i:3"/><rect x="329.0" y="0" width="84.5" height="741.0" fill="#fff" style="--i:4"/><rect x="411.5" y="0" width="84.5" height="741.0" fill="#fff" style="--i:5"/><rect x="494.0" y="0" width="84.5" height="741.0" fill="#fff" style="--i:6"/><rect x="576.5" y="0" width="84.5" height="741.0" fill="#fff" style="--i:7"/></mask></defs>
+        <g mask="url(#pages)"><use href="#emblem"/></g>
+      </svg>
+    </div>
+    <div class="state-copy">
+      <h2 class="label" id="st-h">Maison</h2>
+      <p class="lead">Cartea nu stă pe raft. Se poartă — pe umăr, la ureche, între pagini. Facem obiecte pentru oameni care citesc, desenate după semnele scrisului.</p>
+      <a class="lnk" href="#maison">Despre Se Poartă Cartea</a>
+    </div>
+  </section>
+
+  <div class="punct" aria-hidden="true"><span class="gl g-lo">„</span></div>
+
+  <section class="band wrap ce" id="colour-edit" aria-labelledby="ce-h">
+    <div class="ce-stage" id="ce-stage"><div class="ce-wash" id="ce-wash"></div></div>
+    <div class="ce-copy">
+      <h2 class="label" id="ce-h">Colour Edit · Tote Se Poartă Cartea</h2>
+      <div class="ce-name" id="ce-name" aria-hidden="true"></div>
+      <p class="opt-l">Culoare: <b id="ce-label"></b></p>
+      <div class="sw" id="ce-sw" role="group" aria-label="Alege culoarea"></div>
+      <p class="body">Același tote, cinci culori pline. Pânza tehnică ține culoarea, mânerele coniac o încadrează, emblema metalică o semnează.</p>
+      <div><a class="btn" id="ce-cta" href="#produs-tote">Vezi tote-ul</a></div>
+    </div>
+  </section>
+
+  <section class="bnr" id="b-mid1" hidden></section>
+
+  <section class="band wrap" id="selectia" aria-labelledby="sel-h">
+    <div class="sec-h">
+      <h2 class="h2" id="sel-h">Obiecte de design</h2>
+      <div class="tabs" id="sel-tabs" role="group" aria-label="Filtrează selecția"></div>
+    </div>
+    <div class="grid" id="sel-grid"></div>
+    <p style="margin-top:48px"><a class="lnk" id="sel-all" href="#colectie-toate">Vezi toate obiectele</a></p>
+  </section>
+
+  <div class="punct" aria-hidden="true"><span class="gl g-sc">;</span></div>
+
+  <section class="macro" id="macro" aria-labelledby="mc-h">
+    <div class="macro-pin" id="macro-pin">
+      <div class="macro-stage">
+        <img class="l1" src="produse-genti/1_genti.webp" alt="Tote Se Poartă Cartea în smarald, vedere completă" loading="lazy">
+        <img class="l2" src="produse-genti/1_genti_2.webp" alt="Detaliu macro: emblema metalică pe pânza smarald" loading="lazy">
+        <img class="l3" src="produse-genti/1_genti_3.webp" alt="Detaliu macro: interiorul cu buzunare și borduri croco" loading="lazy">
+      </div>
+      <div class="macro-copy">
+        <h2 class="h2" id="mc-h">De aproape</h2>
+        <ol class="steps" id="steps">
+          <li class="on"><h3>Silueta</h3><p>Un tote amplu, cu baza lată și mânere coniac cu textură croco, gândit pentru un roman, o agendă și tot ce porți cu tine.</p></li>
+          <li><h3>Emblema</h3><p>Silueta Se Poartă Cartea în relief metalic, prinsă pe pânză ca o broșă.</p></li>
+          <li><h3>Interiorul</h3><p>Pânză deschisă la culoare, buzunare cu borduri croco pentru telefon și carnet.</p></li>
+        </ol>
+        <div><a class="lnk" href="#produs-tote--smarald">Tote Se Poartă Cartea · Smarald</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="look" id="look" aria-labelledby="lk-h">
+    <div class="look-pin" id="look-pin" tabindex="0" aria-label="Lookbook, derulează orizontal">
+      <div class="look-track" id="look-track">
+        <div class="look-title"><h2 class="h1" id="lk-h">Lookbook</h2><p class="body">Galerii albe, umbre lungi și obiecte care își păstrează culoarea. O poveste în trei capitole.</p><div><a class="lnk" href="#lookbook">Deschide lookbook-ul</a></div></div>
+      </div>
+    </div>
+    <div class="look-nav"><button class="ib" id="lk-prev" aria-label="Imaginea anterioară"><svg class="ico"><use href="#i-back"/></svg></button><button class="ib" id="lk-next" aria-label="Imaginea următoare"><svg class="ico"><use href="#i-arrow"/></svg></button></div>
+  </section>
+
+  <section class="jw band" id="bijuterii" aria-labelledby="jw-h">
+    <div class="wrap">
+      <div class="jw-top">
+        <div class="jw-glyphs" aria-hidden="true"><i><span class="gl g-lo">„</span></i><i><span class="gl g-sc">;</span></i><i><span class="gl g-am">&amp;</span></i></div>
+        <div style="display:grid;gap:24px">
+          <h2 class="h2" id="jw-h">Bijuterii literare</h2>
+          <p class="body">Ghilimele pentru dialog, punct și virgulă pentru flux, ampersand pentru conjuncție. Trei semne ale scrisului, fiecare în propria cutie-carte, în argintiu sau auriu.</p>
+          <div><a class="btn inv" href="#colectie-bijuterii">Descoperă bijuteriile</a></div>
+        </div>
+      </div>
+      <div class="jw-row">
+        <figure class="jw-feature"><img id="jw-img" alt="" loading="lazy"></figure>
+        <div class="grid" id="jw-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap dip" id="b-dip" hidden></section>
+
+  <section class="band wrap bk" id="carti" aria-labelledby="bk-h">
+    <figure class="bk-main"><img id="bk-img" alt="" loading="lazy"></figure>
+    <div class="bk-copy">
+      <h2 class="h2" id="bk-h">Cărți ca obiecte</h2>
+      <p class="body">Cartea de Aur din colecția D’Oro, în cutie de catifea neagră. Semnul de carte Glifo, realizat integral în Italia. Jurnalele „Prima noastră poveste”, pentru primele pagini ale unei familii.</p>
+      <div class="bk-mini" id="bk-mini"></div>
+      <div><a class="lnk" href="#colectie-carti">Toate cărțile și semnele de carte</a></div>
+    </div>
+  </section>
+
+  <section class="band wrap sc" id="esarfe" aria-labelledby="sc-h">
+    <div class="sc-copy">
+      <p class="label">Eșarfe</p>
+      <h2 class="h1" id="sc-h">Cerul din burtă</h2>
+      <p class="body">Imprimeul poartă titlul romanului, numele Ioanei Nicolaie și semnătura Editura Paralela 45 — o copertă care se înnoadă. Două coloristici: Apus și Lavandă.</p>
+      <div class="sw" id="sc-sw" role="group" aria-label="Coloristica eșarfei"></div>
+      <div><a class="btn" id="sc-cta" href="#produs-esarfa-cerul--apus">Vezi eșarfa</a></div>
+    </div>
+    <figure class="sc-img"><img id="sc-img" alt="" loading="lazy"></figure>
+  </section>
+
+  <section class="bnr" id="b-close" hidden></section>
+
+  <div class="punct" aria-hidden="true"><span class="gl g-pt">.</span></div>
+
+  <section class="band wrap nl" aria-labelledby="nl-h">
+    <div>
+      <h2 class="h2" id="nl-h">Scrisori de la Se Poartă Cartea</h2>
+      <p class="body" style="margin-top:20px">Noile colecții, edițiile limitate și poveștile din spatele obiectelor.</p>
+    </div>
+    <form id="nl-form" novalidate>
+      <label class="label" for="nl-email">Adresa de e-mail</label>
+      <div class="field"><input id="nl-email" type="email" autocomplete="email" required placeholder="nume@exemplu.ro"><button type="submit">Abonează-te</button></div>
+      <p class="msg" id="nl-msg" aria-live="polite"></p>
+    </form>
+  </section>
+</div>
+
+<div id="v-page" hidden></div>
+</main>
+
+<footer class="ft">
+  <div class="ft-top wrap">
+    <a class="ft-logo" href="#acasa" aria-label="Se Poartă Cartea — acasă"><svg viewBox="0 0 836 1147" aria-hidden="true"><use href="#logo-s"/></svg></a>
+    <div><h2>Colecții</h2><ul id="ft-cats"></ul></div>
+    <div><h2>Maison</h2><ul><li><a href="#maison">Despre noi</a></li><li><a href="#lookbook">Lookbook</a></li><li><a href="#colour-edit">Colour Edit</a></li><li><a href="#produs-cartea-de-aur--auriu">Comenzi speciale</a></li></ul></div>
+    <div><h2>Asistență</h2><ul><li><span>Livrare prin curier în România</span></li><li><span>Retur în 14 zile</span></li><li><span>Ambalaj de cadou inclus</span></li></ul></div>
+  </div>
+  <div class="ft-b wrap"><span>© 2026 Se Poartă Cartea</span><span>Prototip de site · prețurile afișate sunt orientative</span></div>
+</footer>
+
+<script>
+{
+const D={"products": [{"id": "tote", "cat": "genti", "name": "Tote Se Poartă Cartea", "price": 890, "tag": "Pânză tehnică, mânere coniac, emblemă metalică", "desc": "Un tote amplu, gândit pentru cărțile pe care nu le lași acasă. Pânză tehnică cu luciu discret, mânere coniac cu textură croco și emblema Se Poartă Cartea în relief metalic. Interior bej cu buzunare căptușite pentru telefon și agendă.", "details": ["Mânere coniac cu textură croco", "Emblemă metalică în relief", "Fermoar pe toată lungimea", "Interior bej cu două buzunare"], "variants": [{"key": "smarald", "name": "Smarald", "hex": "#1F8A63", "imgs": ["produse-genti/1_genti.webp", "produse-genti/1_genti_2.webp", "produse-genti/1_genti_3.webp"], "price": null}, {"key": "oranj", "name": "Oranj", "hex": "#EE8A12", "imgs": ["produse-genti/2_genti.webp", "produse-genti/2_genti_2.webp", "produse-genti/2_genti_3.webp"], "price": null}, {"key": "stacojiu", "name": "Stacojiu", "hex": "#E8352F", "imgs": ["produse-genti/3_genti.webp", "produse-genti/3_genti_2.webp", "produse-genti/3_genti_3.webp"], "price": null}, {"key": "burgund", "name": "Burgund", "hex": "#8A2940", "imgs": ["produse-genti/4_genti.webp", "produse-genti/4_genti_2.webp", "produse-genti/4_genti_3.webp"], "price": null}, {"key": "bleumarin", "name": "Bleumarin", "hex": "#2B3250", "imgs": ["produse-genti/5_genti.webp", "produse-genti/5_genti_2.webp", "produse-genti/5_genti_3.webp"], "price": null}]}, {"id": "geanta-umar", "cat": "genti", "name": "Geanta de umăr Lacquer", "price": 1190, "tag": "Pânză lăcuită, curea în dungi, patch cu emblemă", "desc": "Silueta moale a unei genți de bibliotecă, cu suprafață lăcuită care prinde lumina. Mânere scurte pentru mână, curea detașabilă în dungi pentru purtare pe umăr și patch cu emblema imprimată în relief.", "details": ["Pânză lăcuită cu cusături vizibile", "Curea detașabilă în dungi", "Patch cu emblemă în relief", "Buzunar interior cu fermoar"], "variants": [{"key": "bleumarin-alb", "name": "Bleumarin & alb", "hex": "#14182A", "imgs": ["produse-genti/genti_1.webp", "produse-genti/genti_3.webp", "produse-genti/genti_4.webp", "produse-genti/genti_5.webp", "produse-genti/genti_2.webp"], "price": null}, {"key": "bleumarin-rosu", "name": "Bleumarin & roșu", "hex": "#A8171F", "imgs": ["produse-genti/genti_6.webp", "produse-genti/genti_7.webp", "produse-genti/genti_9.webp", "produse-genti/genti_8.webp", "produse-genti/genti_10.webp"], "price": null}, {"key": "camel", "name": "Camel", "hex": "#B0854F", "imgs": ["produse-genti/genti_11.webp", "produse-genti/genti_12.webp", "produse-genti/genti_14.webp", "produse-genti/genti_13.webp", "produse-genti/genti_15.webp"], "price": null}, {"key": "gri", "name": "Gri perlă", "hex": "#97918E", "imgs": ["produse-genti/genti_16.webp", "produse-genti/genti_17.webp", "produse-genti/genti_19.webp", "produse-genti/genti_18.webp", "produse-genti/genti_20.webp"], "price": null}, {"key": "oranj", "name": "Oranj", "hex": "#D2350A", "imgs": ["produse-genti/genti_21.webp", "produse-genti/genti_22.webp", "produse-genti/genti_24.webp", "produse-genti/genti_23.webp", "produse-genti/genti_25.webp"], "price": null}]}, {"id": "penar-mare", "cat": "piele", "name": "Penar Biblioteca", "price": 390, "tag": "Pânză tehnică, borduri coniac, emblemă metalică", "desc": "Penarul care stă bine lângă un stilou bun. Aceeași pânză și aceleași borduri coniac ca tote-ul, cu emblema metalică pe lateral și fermoar argintiu.", "details": ["Borduri coniac cu textură croco", "Emblemă metalică", "Fermoar argintiu cu tras gravat"], "variants": [{"key": "smarald", "name": "Smarald", "hex": "#1F8A63", "imgs": ["produse-accesorii/1_penare_mari.webp", "produse-accesorii/1_penare_mari_3.webp", "produse-accesorii/1_penare_mari_2.webp"], "price": null}, {"key": "burgund", "name": "Burgund", "hex": "#6E1F33", "imgs": ["produse-accesorii/2_penare_mari.webp", "produse-accesorii/2_penare_mari_3.webp", "produse-accesorii/2_penare_mari_2.webp"], "price": null}, {"key": "stacojiu", "name": "Stacojiu", "hex": "#E8352F", "imgs": ["produse-accesorii/3_penare_mari.webp", "produse-accesorii/3_penare_mari_3.webp", "produse-accesorii/3_penare_mari_2.webp"], "price": null}]}, {"id": "penar-piele", "cat": "piele", "name": "Penar Margine", "price": 290, "tag": "Finisaj granulat, emblemă embosată", "desc": "Un penar plat, cât să încapă între pagini. Suprafață granulată, emblema Se Poartă Cartea embosată tonal și tras din același material.", "details": ["Emblemă embosată tonal", "Tras de fermoar asortat", "Format plat"], "variants": [{"key": "burgund", "name": "Burgund", "hex": "#5E1426", "imgs": ["produse-accesorii/1_penare_mici.webp", "produse-accesorii/1_penare_mici_2.webp"], "price": null}, {"key": "rosu", "name": "Roșu", "hex": "#D61F26", "imgs": ["produse-accesorii/2_penare_mici.webp", "produse-accesorii/2_penare_mici_2.webp"], "price": null}, {"key": "coniac", "name": "Coniac", "hex": "#8A4A2C", "imgs": ["produse-accesorii/3_penare_mici.webp", "produse-accesorii/3_penare_mici_2.webp"], "price": null}, {"key": "verde", "name": "Verde pădure", "hex": "#1E3A2F", "imgs": ["produse-accesorii/4_penare_mici.webp", "produse-accesorii/4_penare_mici_2.webp"], "price": null}]}, {"id": "breloc-semn", "cat": "piele", "name": "Breloc Punctuație", "price": 249, "tag": "Semn de punctuație, ciucure, inel auriu", "desc": "Un semn de punctuație purtat la vedere. Fiecare breloc combină un semn — ampersand, ghilimea sau punct — cu un ciucure în contrast și plăcuța aurie cu emblema.", "details": ["Plăcuță aurie cu emblemă", "Ciucure în contrast", "Carabină și inel aurii"], "variants": [{"key": "ampersand", "name": "Ampersand", "hex": "#C8232B", "imgs": ["produse-accesorii/1_brelocuri_mari.webp", "produse-accesorii/1_brelocuri_mari_2.webp"], "price": null}, {"key": "ghilimea", "name": "Ghilimea", "hex": "#9E1B24", "imgs": ["produse-accesorii/2_brelocuri_mari.webp", "produse-accesorii/2_brelocuri_mari_2.webp"], "price": null}, {"key": "punct", "name": "Punct", "hex": "#1E2C5A", "imgs": ["produse-accesorii/3_brelocuri_mari.webp", "produse-accesorii/3_brelocuri_mari_2.webp"], "price": null}]}, {"id": "breloc-emblema", "cat": "piele", "name": "Breloc Emblemă", "price": 149, "tag": "Disc cusut, emblemă aurie, inel auriu", "desc": "Un disc cusut manual, cu emblema Se Poartă Cartea imprimată în foiță aurie. Mic, dar ușor de recunoscut.", "details": ["Emblemă în foiță aurie", "Cusătură perimetrală", "Inel auriu"], "variants": [{"key": "bleumarin", "name": "Bleumarin", "hex": "#1D3570", "imgs": ["produse-accesorii/1_brelocuri_mici.webp"], "price": null}, {"key": "albastru", "name": "Albastru", "hex": "#4E86B8", "imgs": ["produse-accesorii/2_brelocuri_mici.webp"], "price": null}, {"key": "oranj", "name": "Oranj", "hex": "#E5461F", "imgs": ["produse-accesorii/3_brelocuri_mici.webp"], "price": null}, {"key": "verde", "name": "Verde", "hex": "#1C6648", "imgs": ["produse-accesorii/4_brelocuri_mici.webp"], "price": null}, {"key": "grafit", "name": "Grafit", "hex": "#55585E", "imgs": ["produse-accesorii/5_brelocuri_mici.webp"], "price": null}, {"key": "bleu", "name": "Bleu", "hex": "#9DB1CB", "imgs": ["produse-accesorii/6_brelocuri_mici.webp"], "price": null}]}, {"id": "cercei-ghilimele", "cat": "bijuterii", "name": "Cercei Ghilimele", "price": 590, "tag": "Dialog — două ghilimele, o conversație", "desc": "Dialogue. Doi cercei în forma ghilimelelor, ca o replică ce abia începe. Prezentați într-o cutie-carte cu fișă tipărită.", "details": ["Ambalaj tip carte", "Disponibili în argintiu și auriu"], "variants": [{"key": "argintiu", "name": "Argintiu", "hex": "#C9CBCF", "imgs": ["produse-accesorii/1_cercei_ghilimele_2.webp", "produse-accesorii/1_cercei_ghilimele_1.webp"], "price": 590}, {"key": "auriu", "name": "Auriu", "hex": "#D4A64A", "imgs": ["produse-accesorii/1_cercei_ghilimele_4.webp", "produse-accesorii/1_cercei_ghilimele_3.webp"], "price": 690}]}, {"id": "cercei-punct-virgula", "cat": "bijuterii", "name": "Cercei Punct și virgulă", "price": 590, "tag": "Flux — pauza dintre două gânduri", "desc": "Flux. Punctul și virgula, semnul care leagă fără să oprească. Prezentați într-o cutie-carte cu fișă tipărită.", "details": ["Ambalaj tip carte", "Disponibili în argintiu și auriu"], "variants": [{"key": "argintiu", "name": "Argintiu", "hex": "#C9CBCF", "imgs": ["produse-accesorii/2_cercei_p_virgula_2.webp", "produse-accesorii/2_cercei_p_virgula_1.webp"], "price": 590}, {"key": "auriu", "name": "Auriu", "hex": "#D4A64A", "imgs": ["produse-accesorii/2_cercei_p_virgula_4.webp", "produse-accesorii/2_cercei_p_virgula_3.webp"], "price": 690}]}, {"id": "cercei-ampersand", "cat": "bijuterii", "name": "Cercei Ampersand", "price": 590, "tag": "Conjuncție — și, și, și", "desc": "Conjunction. Ampersandul, cea mai elegantă formă a lui „și”. Prezentați într-o cutie-carte cu fișă tipărită.", "details": ["Ambalaj tip carte", "Disponibili în argintiu și auriu"], "variants": [{"key": "argintiu", "name": "Argintiu", "hex": "#C9CBCF", "imgs": ["produse-accesorii/3_cercei_p_virgula_2.webp", "produse-accesorii/3_cercei_p_virgula_1.webp"], "price": 590}, {"key": "auriu", "name": "Auriu", "hex": "#D4A64A", "imgs": ["produse-accesorii/3_cercei_p_virgula_4.webp", "produse-accesorii/3_cercei_p_virgula_3.webp"], "price": 690}]}, {"id": "semn-glifo", "cat": "carti", "name": "Semn de carte Glifo", "price": 450, "tag": "Realizat integral în Italia", "desc": "Glifo este un semn de carte realizat integral în Italia, din alamă cu finisaj auriu. Emblema Se Poartă Cartea, fin gravată, stă într-un desen inspirat de semnele scrisului: o constelație de litere, virgule și apostrofuri.", "details": ["Made in Italy", "Emblemă gravată", "Cutie de prezentare cu fișă"], "variants": [{"key": "auriu", "name": "Auriu", "hex": "#D4A64A", "imgs": ["produse-carti/2_semn_carte_2.webp", "produse-carti/1_semn_carte_1.webp", "produse-carti/2_semn_carte_1.webp", "produse-carti/1_semn_carte_2.webp", "produse-carti/2_semn_carte_3.webp"], "price": null}]}, {"id": "semn-doro", "cat": "carti", "name": "Semn de carte D’Oro", "price": 390, "tag": "Colecția D’Oro", "desc": "Un semn de carte auriu, fațetat ca un mozaic, din colecția D’Oro. Se așază între pagini ca o linie de lumină.", "details": ["Colecția D’Oro", "Cutie albă de prezentare"], "variants": [{"key": "auriu", "name": "Auriu", "hex": "#D4A64A", "imgs": ["produse-carti/semn_carte_5.webp", "produse-carti/semn_carte_4.webp", "produse-carti/semn_carte_1.webp", "produse-carti/semn_carte_2.webp", "produse-carti/semn_carte_3.webp"], "price": null}]}, {"id": "cartea-de-aur", "cat": "carti", "name": "Cartea de Aur D’Oro", "price": null, "tag": "Ediție de colecție în cutie de catifea", "desc": "Un obiect de colecție: cartea cu copertă aurie lucrată manual, plăcuța Se Poartă Cartea și cutia neagră din catifea a colecției D’Oro. Disponibilă la comandă.", "details": ["Ediție de colecție", "Cutie din catifea neagră", "Disponibilă la comandă"], "variants": [{"key": "auriu", "name": "Auriu", "hex": "#C9A24A", "imgs": ["produse-carti/3_poze_carte_aurie.webp", "produse-carti/4_poze_carte_aurie.webp", "produse-carti/1_poze_carte_aurie.webp", "produse-carti/5_poze_carte_aurie.webp", "produse-carti/2_poze_carte_aurie.webp"], "price": null}]}, {"id": "jurnal-silhouette", "cat": "carti", "name": "Prima noastră poveste · Silhouette", "price": 149, "tag": "Cronicile gânguritului — folio auriu", "desc": "Jurnalul primelor luni, legat în pânză, cu silueta și inimile imprimate în folio auriu. Un loc pentru primele cuvinte, primele fotografii și toate întrebările de la început.", "details": ["Copertă cartonată îmbrăcată în pânză", "Folio auriu", "Semn de carte din panglică"], "variants": [{"key": "blush", "name": "Blush", "hex": "#E9CFC6", "imgs": ["produse-carti/agende_13.webp", "produse-carti/agende_14.webp"], "price": null}, {"key": "rosu", "name": "Roșu", "hex": "#D4262C", "imgs": ["produse-carti/agende_15.webp", "produse-carti/agende_16.webp"], "price": null}, {"key": "negru", "name": "Negru", "hex": "#2D2D2B", "imgs": ["produse-carti/agende_17.webp", "produse-carti/agende_18.webp"], "price": null}, {"key": "burgund", "name": "Burgund", "hex": "#6C1C26", "imgs": ["produse-carti/agende_19.webp", "produse-carti/agende_20.webp"], "price": null}, {"key": "indigo", "name": "Indigo", "hex": "#3B2C6E", "imgs": ["produse-carti/agende_21.webp", "produse-carti/agende_22.webp"], "price": null}, {"key": "roz", "name": "Roz", "hex": "#C9407A", "imgs": ["produse-carti/agende_23.webp", "produse-carti/agende_24.webp"], "price": null}]}, {"id": "jurnal-ganguritul", "cat": "carti", "name": "Prima noastră poveste · Gânguritul", "price": 149, "tag": "Cronicile gânguritului — ilustrații în folio", "desc": "Aceeași poveste, spusă cu mici personaje de pădure trasate în folio auriu. Pânză colorată, colțuri drepte, panglică de semn.", "details": ["Copertă cartonată îmbrăcată în pânză", "Ilustrații în folio auriu", "Semn de carte din panglică"], "variants": [{"key": "albastru", "name": "Albastru", "hex": "#1F5FD0", "imgs": ["produse-carti/agende_25.webp", "produse-carti/agende_26.webp"], "price": null}, {"key": "salvie", "name": "Gri salvie", "hex": "#9AABAE", "imgs": ["produse-carti/agende_27.webp", "produse-carti/agende_28.webp"], "price": null}, {"key": "bleumarin", "name": "Bleumarin", "hex": "#22345E", "imgs": ["produse-carti/agende_29.webp", "produse-carti/agende_30.webp"], "price": null}, {"key": "roz", "name": "Roz", "hex": "#D98AA8", "imgs": ["produse-carti/agende_31.webp", "produse-carti/agende_32.webp"], "price": null}, {"key": "magenta", "name": "Magenta", "hex": "#B0236E", "imgs": ["produse-carti/agende_33.webp", "produse-carti/agende_34.webp"], "price": null}]}, {"id": "jurnal-ilustrat", "cat": "carti", "name": "Prima noastră poveste · Ilustrat", "price": 149, "tag": "Cronicile gânguritului — coperte pictate", "desc": "Coperte pictate: trandafiri în lumină de seară sau frunze de acuarelă. Pentru cei care vor ca primul jurnal să arate ca o carte de artă.", "details": ["Copertă cartonată", "Tipar integral", "Semn de carte din panglică"], "variants": [{"key": "trandafiri", "name": "Trandafiri", "hex": "#7A2A2A", "imgs": ["produse-carti/agende_1.webp", "produse-carti/agende_4.webp", "produse-carti/agende_3.webp", "produse-carti/agende_2.webp"], "price": null}, {"key": "acuarela-verde", "name": "Acuarelă verde", "hex": "#56685F", "imgs": ["produse-carti/agende_9.webp", "produse-carti/agende_12.webp", "produse-carti/agende_11.webp", "produse-carti/agende_10.webp"], "price": null}, {"key": "acuarela-rosie", "name": "Acuarelă roșie", "hex": "#A8434B", "imgs": ["produse-carti/agende_5.webp", "produse-carti/agende_8.webp", "produse-carti/agende_7.webp", "produse-carti/agende_6.webp"], "price": null}]}, {"id": "esarfa-cerul", "cat": "esarfe", "name": "Eșarfa Cerul din burtă", "price": 490, "tag": "După romanul Ioanei Nicolaie · Editura Paralela 45", "desc": "O eșarfă din colecția literară: câmpuri de culoare și umbre care trec prin țesătură, cu titlul „Cerul din burtă” al Ioanei Nicolaie așezat ca pe o copertă.", "details": ["Colecție literară Editura Paralela 45", "Margini rulate", "Imprimeu integral"], "variants": [{"key": "apus", "name": "Apus", "hex": "#E8452E", "imgs": ["produse-accesorii/esarfe_1.webp", "produse-accesorii/esarfe_2.webp", "produse-accesorii/esarfe_5.webp", "produse-accesorii/esarfe_4.webp", "produse-accesorii/esarfe_3.webp", "produse-accesorii/esarfe_6.webp"], "price": null}, {"key": "lavanda", "name": "Lavandă", "hex": "#A9A4C6", "imgs": ["produse-accesorii/esarfe_8.webp", "produse-accesorii/esarfe10.webp", "produse-accesorii/esarfe11.webp", "produse-accesorii/esarfe_7.webp", "produse-accesorii/esarfe_9.webp"], "price": null}]}], "cats": [["genti", "Genți"], ["piele", "Mici obiecte din piele"], ["bijuterii", "Bijuterii literare"], ["carti", "Cărți & semne de carte"], ["esarfe", "Eșarfe"]]};
+const C={"heroMode": "full", "hero": [{"src": "media/c-tote-oranj-galerie.webp", "alt": "Femeie în cămașă albă și pantaloni negri, cu tote-ul Se Poartă Cartea oranj, într-o galerie albă", "pos": "50% 50%", "posM": "84% 50%", "tone": "light", "link": "tote--oranj", "caption": "Tote Se Poartă Cartea · Oranj"}, {"src": "media/c-alb-negru-umar-oranj.webp", "alt": "Cuplu în alb și negru într-o galerie, ea poartă geanta de umăr Lacquer oranj", "pos": "50% 40%", "posM": "74% 50%", "tone": "light", "link": "geanta-umar--oranj", "caption": "Geanta de umăr Lacquer · Oranj"}, {"src": "media/c-tote-bleumarin.webp", "alt": "Femeie în palton negru lângă o coloană albă, cu tote-ul Se Poartă Cartea bleumarin", "pos": "50% 50%", "posM": "64% 50%", "tone": "light", "link": "tote--bleumarin", "caption": "Tote Se Poartă Cartea · Bleumarin"}], "nav": {"genti": "media/c-tote-oranj-trepte.webp", "piele": "produse-accesorii/1_penare_mari.webp", "bijuterii": "media/c-cercel-profil.webp", "carti": "produse-carti/3_poze_carte_aurie.webp", "esarfe": "produse-accesorii/esarfe_1.webp", "lookbook": "media/c-umar-oranj-prag.webp", "maison": "media/c-umar-gri.webp"}, "look": [{"src": "media/c-umar-oranj-prag.webp", "alt": "Femeie în rochie albă și sacou negru, cu geanta de umăr Lacquer oranj", "link": "geanta-umar--oranj", "caption": "Geanta de umăr Lacquer · Oranj", "pos": "50% 50%"}, {"src": "media/c-umar-gri.webp", "alt": "Bărbat în cămașă albă cu geanta de umăr Lacquer gri purtată în diagonală", "link": "geanta-umar--gri", "caption": "Geanta de umăr Lacquer · Gri perlă", "pos": "50% 40%"}, {"src": "media/c-alb-negru-umar-oranj.webp", "alt": "Cuplu în alb și negru, geanta oranj singura culoare", "link": "geanta-umar--oranj", "caption": "Geanta de umăr Lacquer · Oranj", "pos": "62% 45%", "wide": true}, {"src": "media/c-tote-oranj-trepte.webp", "alt": "Femeie în palton negru pe treptele galeriei, lângă tote-ul oranj", "link": "tote--oranj", "caption": "Tote Se Poartă Cartea · Oranj", "pos": "50% 50%"}, {"src": "media/c-cercel-profil.webp", "alt": "Profil de femeie cu cercelul Punct și virgulă auriu", "link": "cercei-punct-virgula--auriu", "caption": "Cercei Punct și virgulă · Auriu", "pos": "50% 40%"}, {"src": "media/c-cuplu-galerie.webp", "alt": "Cuplu care traversează galeria, cu tote-ul bleumarin și geanta de umăr gri", "link": "tote--bleumarin", "caption": "Tote · Bleumarin  ·  Geanta de umăr · Gri perlă", "pos": "68% 50%", "wide": true}], "jewel": {"src": "media/c-cercel-profil.webp", "alt": "Profil de femeie cu cercelul Punct și virgulă auriu", "pos": "50% 38%"}, "scarf": {"src": "produse-accesorii/esarfe_1.webp", "alt": "Eșarfa Cerul din burtă, colorit Apus", "pos": "50% 50%"}, "books": {"src": "produse-carti/3_poze_carte_aurie.webp", "alt": "Cartea de Aur D’Oro în cutia de catifea", "pos": "50% 50%"}, "banners": {"mid1": {"src": "media/c-umar-camel-scari.webp", "alt": "Femeie urcând scările unei galerii albe, cu geanta de umăr Lacquer camel purtată în diagonală", "pos": "50% 50%", "posM": "84% 45%", "tone": "light", "title": "Geanta de umăr Lacquer", "text": "Pânză lăcuită care prinde lumina, curea în dungi purtată în diagonală. Aici, în camel.", "link": "geanta-umar--camel", "cta": "Vezi geanta camel"}, "close": {"src": "media/c-cuplu-galerie.webp", "alt": "Cuplu care traversează galeria, cu tote-ul bleumarin și geanta de umăr gri", "pos": "50% 50%", "posM": "72% 50%", "tone": "light", "title": "Bleumarin și gri perlă", "text": "Tote-ul Se Poartă Cartea și geanta de umăr Lacquer, purtate prin galerie.", "link": "tote--bleumarin", "cta": "Vezi tote-ul bleumarin"}, "diptych": {"title": "Cum se poartă", "text": "Pânză lăcuită în diagonală peste o cămașă albă. Tote-ul oranj pe treptele galeriei.", "items": [{"src": "media/c-umar-gri.webp", "alt": "Bărbat în cămașă albă cu geanta de umăr Lacquer gri", "link": "geanta-umar--gri", "caption": "Geanta de umăr Lacquer · Gri perlă", "pos": "50% 40%"}, {"src": "media/c-tote-oranj-trepte.webp", "alt": "Femeie în palton negru pe trepte, cu tote-ul oranj", "link": "tote--oranj", "caption": "Tote Se Poartă Cartea · Oranj", "pos": "50% 50%"}]}}, "cols": {"genti": {"src": "media/c-tote-oranj-pas.webp", "alt": "Pas în pantaloni negri largi, cu tote-ul oranj ținut de mânerele coniac", "pos": "50% 55%", "posM": "74% 50%", "tone": "light", "title": "Tote Se Poartă Cartea · Oranj", "link": "tote--oranj", "cta": "Vezi tote-ul"}, "bijuterii": {"src": "media/c-cercel-banner.webp", "alt": "Femeie cu păr negru scurt, în profil, purtând cercelul Punct și virgulă auriu", "pos": "50% 40%", "posM": "76% 40%", "tone": "light", "title": "Cercei Punct și virgulă · Auriu", "link": "cercei-punct-virgula--auriu", "cta": "Vezi cerceii"}}, "worn": {"tote--oranj": {"src": "media/c-tote-oranj-trepte.webp", "alt": "Tote-ul oranj purtat: femeie în palton negru pe treptele galeriei", "pos": "62% 70%"}, "tote--bleumarin": {"src": "media/c-tote-bleumarin.webp", "alt": "Tote-ul bleumarin purtat într-o galerie albă", "pos": "64% 60%"}, "geanta-umar--oranj": {"src": "media/c-umar-oranj-prag.webp", "alt": "Geanta de umăr oranj purtată pe umăr", "pos": "50% 62%"}, "geanta-umar--gri": {"src": "media/c-umar-gri.webp", "alt": "Geanta de umăr gri purtată în diagonală", "pos": "50% 42%"}, "geanta-umar--camel": {"src": "media/c-umar-camel-scari.webp", "alt": "Geanta de umăr camel purtată pe scări", "pos": "84% 50%"}, "cercei-punct-virgula--auriu": {"src": "media/c-cercel-profil.webp", "alt": "Cercelul Punct și virgulă auriu purtat", "pos": "62% 42%"}}};
+const P=D.products,CATS=D.cats;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'Preț la cerere':new Intl.NumberFormat('ro-RO').format(n)+' lei';
+const byId=id=>P.find(p=>p.id===id);
+const vOf=(p,k)=>p.variants.find(v=>v.key===k)||p.variants[0];
+const priceOf=(p,v)=>v.price??p.price;
+const catName=c=>(CATS.find(x=>x[0]===c)||['','Toate obiectele'])[1];
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const fit=el=>{if(!el)return;el.style.fontSize='';const fs=parseFloat(getComputedStyle(el).fontSize);if(el.scrollWidth>el.clientWidth+1)el.style.fontSize=(fs*el.clientWidth/el.scrollWidth*.97).toFixed(1)+'px'};
+const letters=(t)=>[...t].map((ch,i)=>`<span style="--i:${i}">${ch===' '?'&nbsp;':esc(ch)}</span>`).join('');
+window.dataLayer=window.dataLayer||[];
+const track=(event,params={})=>window.dataLayer.push({event,...params});
+const gaItem=(p,v,q=1)=>({item_id:p.id+'--'+v.key,item_name:p.name,item_variant:v.name,item_category:catName(p.cat),price:priceOf(p,v),quantity:q});
+const vh=$('#v-home'),vp=$('#v-page');
+const CAT_COPY={genti:'Două siluete, zece culori. Pânză tehnică și pânză lăcuită, mânere coniac și emblema în metal.',piele:'Penare, brelocuri și semne mici purtate la vedere: punctuația care însoțește o carte.',bijuterii:'Ghilimele, punct și virgulă, ampersand. Semnele scrisului, purtate ca bijuterii.',carti:'Cartea de Aur, semne de carte lucrate în Italia și jurnalele primelor povești.',esarfe:'Eșarfe-copertă: imprimeul poartă titlul „Cerul din burtă” și numele Ioanei Nicolaie.',toate:'Toate obiectele Se Poartă Cartea, de la genți la semne de carte.'};
+const EXPAND=new Set(['genti','piele','bijuterii','esarfe']);
+
+/* ---------- cards ---------- */
+const vword=p=>p.cat==='bijuterii'?'finisaje':p.id==='jurnal-ilustrat'?'coperte':'culori';
+function card(p,v=p.variants[0],i=0){
+  const im=v.imgs,n=p.variants.length;
+  const dots=n>1?`<span class="dots" aria-hidden="true">${p.variants.map(x=>`<i style="--c:${x.hex}"></i>`).join('')}</span>`:'';
+  return `<a class="card" style="--i:${i}" href="#produs-${p.id}--${v.key}"><span class="card-media"><img class="m1" src="${im[0]}" alt="${esc(p.name+', '+v.name)}" loading="lazy" decoding="async" width="1200" height="1200">${im[1]?`<img class="m2" src="${im[1]}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:''}</span><span class="card-info"><span class="card-n">${esc(p.name)}</span><span class="price">${fmt(priceOf(p,v))}</span><span class="card-v">${esc(v.name)}${n>1?` · ${n} ${vword(p)}`:''}</span></span>${dots}</a>`;
+}
+function listFor(cat){
+  const ps=cat==='toate'?P:P.filter(p=>p.cat===cat);
+  const out=[];
+  for(const p of ps){if(cat!=='toate'&&EXPAND.has(cat))p.variants.forEach(v=>out.push([p,v]));else out.push([p,p.variants[0]])}
+  return out;
+}
+const PICKS=[['tote','smarald'],['geanta-umar','oranj'],['cercei-ghilimele','auriu'],['breloc-semn','ampersand'],['penar-mare','burgund'],['semn-glifo','auriu'],['esarfa-cerul','apus'],['jurnal-silhouette','rosu']];
+
+/* ---------- home: selection ---------- */
+function selRender(cat){
+  const items=cat==='picks'?PICKS.map(([id,k])=>{const p=byId(id);return[p,vOf(p,k)]}):listFor(cat).slice(0,8);
+  $('#sel-grid').innerHTML=items.map(([p,v],i)=>card(p,v,i)).join('');
+  $('#sel-all').href='#colectie-'+(cat==='picks'?'toate':cat);
+  $('#sel-all').textContent=cat==='picks'?'Vezi toate obiectele':'Vezi colecția '+catName(cat);
+  $$('#sel-tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+}
+$('#sel-tabs').innerHTML=[['picks','Selecția'],...CATS].map(([c,n])=>`<button data-c="${c}" aria-pressed="false">${esc(n)}</button>`).join('');
+$('#sel-tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)selRender(b.dataset.c)});
+selRender('picks');
+
+/* ---------- hero: editorial split reveal ---------- */
+const hero=$('#hero'),H={i:0,paused:RM.matches,dur:6500};
+hero.classList.toggle('full',C.heroMode==='full');hero.classList.toggle('split',C.heroMode!=='full');
+$('#slides').innerHTML=C.hero.map((s,i)=>`<div class="slide${i?'':' on'}" aria-hidden="${i?'true':'false'}"><img src="${s.src}" alt="${esc(s.alt)}" style="object-position:${s.pos||'50% 50%'};--pm:${s.posM||s.pos||'50% 50%'}" ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async"></div>`).join('');
+$('#bars').innerHTML=C.hero.map((s,i)=>`<button aria-label="Imaginea ${i+1} din ${C.hero.length}" style="--dur:${H.dur}ms"><i></i></button>`).join('');
+const slides=$$('#slides .slide'),bars=$$('#bars button');
+function heroCap(){const s=C.hero[H.i];const cap=$('#hero-cap');cap.href='#produs-'+s.link;cap.innerHTML=`${esc(s.caption)} <svg class="ico" style="width:18px;height:18px"><use href="#i-arrow"/></svg>`;hero.dataset.tone=s.tone||'light'}
+function heroBars(){bars.forEach((b,j)=>{b.classList.toggle('done',j<H.i);b.classList.remove('run');b.setAttribute('aria-current',j===H.i?'true':'false')});void bars[H.i].offsetWidth;if(!RM.matches)bars[H.i].classList.add('run')}
+function heroGo(n){
+  n=(n+slides.length)%slides.length;if(n===H.i)return;
+  const cur=slides[H.i],nx=slides[n];
+  if(!RM.matches){
+    const src=cur.querySelector('img');
+    ['l','r'].forEach(side=>{const h=document.createElement('div');h.className='half';h.style.clipPath=side==='l'?'inset(0 50% 0 0)':'inset(0 0 0 50%)';const im=src.cloneNode();im.removeAttribute('loading');h.appendChild(im);$('#hero-media').appendChild(h);
+      h.animate([{transform:'translateX(0)'},{transform:`translateX(${side==='l'?'-51%':'51%'})`}],{duration:1150,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}).finished.then(()=>h.remove()).catch(()=>h.remove())});
+  }
+  cur.classList.remove('on');cur.setAttribute('aria-hidden','true');nx.classList.add('on');nx.setAttribute('aria-hidden','false');
+  H.i=n;heroCap();heroBars();
+}
+bars.forEach((b,j)=>{b.addEventListener('click',()=>heroGo(j));b.querySelector('i').addEventListener('animationend',()=>{if(!H.paused)heroGo(H.i+1)})});
+const pp=$('#hero-pp');
+function setPaused(v){if(RM.matches){H.paused=true;hero.classList.add('paused');return}H.paused=v;hero.classList.toggle('paused',v);pp.setAttribute('aria-label',v?'Pornește derularea':'Oprește derularea');pp.querySelector('use').setAttribute('href',v?'#i-play':'#i-pause')}
+pp.addEventListener('click',()=>{if(RM.matches){heroGo(H.i+1);return}setPaused(!H.paused)});
+heroCap();heroBars();setPaused(H.paused);
+if(RM.matches){pp.setAttribute('aria-label','Imaginea următoare');pp.querySelector('use').setAttribute('href','#i-arrow')}
+
+/* ---------- colour edit ---------- */
+const tote=byId('tote');let ceI=0;
+$('#ce-sw').innerHTML=tote.variants.map((v,i)=>`<button style="--c:${v.hex}" aria-pressed="${i===0}" aria-label="${esc(v.name)}" data-i="${i}"><i></i></button>`).join('');
+function wash(el,hex){if(RM.matches)return;el.style.background=hex;el.animate([{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0 0 0 0)',offset:.45},{clipPath:'inset(0 0 100% 0)'}],{duration:1100,easing:'cubic-bezier(.7,0,.2,1)'})}
+function ceSet(i,first){
+  const v=tote.variants[i];ceI=i;
+  const st=$('#ce-stage'),old=$$('img',st);
+  const im=new Image();im.src=v.imgs[0];im.alt=`Tote Se Poartă Cartea, ${v.name}`;im.className=first?'':'off';st.appendChild(im);
+  const show=()=>{requestAnimationFrame(()=>im.classList.remove('off'));old.forEach(o=>{o.classList.add('off');setTimeout(()=>o.remove(),1000)})};
+  if(first)show();else setTimeout(show,RM.matches?0:380);
+  $('#colour-edit').style.setProperty('--accent',v.hex);
+  $('#ce-name').innerHTML=letters(v.name);fit($('#ce-name'));$('#ce-label').textContent=v.name;
+  $('#ce-cta').href=`#produs-tote--${v.key}`;$('#ce-cta').textContent=`Vezi tote-ul în ${v.name.toLowerCase()}`;
+  $$('#ce-sw button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  if(!first){wash($('#ce-wash'),v.hex);track('select_color',{item_id:'tote--'+v.key,color:v.name,location:'colour_edit'})}
+}
+$('#ce-sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&+b.dataset.i!==ceI)ceSet(+b.dataset.i)});
+ceSet(0,true);
+
+/* ---------- lookbook, jewellery, books, scarf ---------- */
+const chapters=[['Capitolul I','Galeria'],['Capitolul II','Culoarea'],['Capitolul III','Punctuația']];
+$('#look-track').insertAdjacentHTML('beforeend',C.look.map((l,i)=>`${i%2===0&&chapters[i/2]?`<p class="look-word" aria-hidden="true"><small>${chapters[i/2][0]}</small>${chapters[i/2][1]}</p>`:''}<figure class="look-item${l.wide?' wide':''}"><a href="#produs-${l.link}"><img src="${l.src}" alt="${esc(l.alt)}" style="object-position:${l.pos||'50% 50%'}" loading="lazy" decoding="async"></a><figcaption>${esc(l.caption)}</figcaption></figure>`).join(''));
+const jwImg=$('#jw-img');jwImg.src=C.jewel.src;jwImg.alt=C.jewel.alt;jwImg.style.objectPosition=C.jewel.pos||'';
+$('#jw-grid').innerHTML=['cercei-ghilimele','cercei-punct-virgula','cercei-ampersand'].map((id,i)=>{const p=byId(id);return card(p,vOf(p,'auriu'),i)}).join('');
+const bkImg=$('#bk-img');bkImg.src=C.books.src;bkImg.alt=C.books.alt;
+$('#bk-mini').innerHTML=[['semn-glifo','auriu'],['jurnal-silhouette','negru']].map(([id,k],i)=>{const p=byId(id);return card(p,vOf(p,k),i)}).join('');
+const scarf=byId('esarfa-cerul');let scI=0;
+$('#sc-sw').innerHTML=scarf.variants.map((v,i)=>`<button style="--c:${v.hex}" aria-pressed="${i===0}" aria-label="${esc(v.name)}" data-i="${i}"><i></i></button>`).join('');
+function scSet(i){const v=scarf.variants[i];scI=i;const im=$('#sc-img');im.src=i===0&&C.scarf.src?C.scarf.src:v.imgs[0];im.alt=i===0?C.scarf.alt:`Eșarfa Cerul din burtă, ${v.name}`;$('#sc-cta').href=`#produs-esarfa-cerul--${v.key}`;$$('#sc-sw button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+$('#sc-sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b){scSet(+b.dataset.i);track('select_color',{item_id:'esarfa-cerul--'+scarf.variants[+b.dataset.i].key,location:'home_scarf'})}});
+scSet(0);
+$('#ft-cats').innerHTML=CATS.map(([c,n])=>`<li><a href="#colectie-${c}">${esc(n)}</a></li>`).join('');
+
+/* ---------- editorial banners ---------- */
+const B=C.banners||{};
+function bnrInner(b,h='h2'){return `<img src="${b.src}" alt="${esc(b.alt)}" style="object-position:${b.pos||'50% 50%'};--pm:${b.posM||b.pos||'50% 50%'}" loading="lazy" decoding="async"><div class="bnr-txt"><${h} >${esc(b.title)}</${h}>${b.text?`<p>${esc(b.text)}</p>`:''}${b.link?`<a class="btn" href="#produs-${b.link}">${esc(b.cta||'Descoperă')}</a>`:''}</div>`}
+['mid1','close'].forEach(k=>{const b=B[k],el=$('#b-'+k);if(b&&b.src){el.innerHTML=bnrInner(b);el.dataset.tone=b.tone||'light';el.classList.toggle('r',b.side==='right');el.setAttribute('aria-label',b.title);el.hidden=false}});
+if(B.diptych&&B.diptych.items){const d=B.diptych,el=$('#b-dip');el.innerHTML=`<div class="dip-h"><h2 class="h2">${esc(d.title)}</h2><p class="body">${esc(d.text||'')}</p></div><div class="dip-grid">${d.items.map(x=>`<figure><a href="#produs-${x.link}"><img src="${x.src}" alt="${esc(x.alt)}" style="object-position:${x.pos||'50% 30%'}" loading="lazy" decoding="async"></a><figcaption>${esc(x.caption)}</figcaption></figure>`).join('')}</div>`;el.hidden=false}
+const galImgs=(p,v)=>{const a=v.imgs.map((s,i)=>({src:s,alt:`${p.name}, ${v.name}${i?' — imaginea '+(i+1):''}`}));const w=(C.worn||{})[p.id+'--'+v.key];if(w)a.splice(1,0,{src:w.src,alt:w.alt,worn:true,pos:w.pos});return a};
+
+/* ---------- menu ---------- */
+const MENU=[...CATS.map(([c,n])=>[`#colectie-${c}`,n,C.nav[c],listFor(c).length+' obiecte']),['#lookbook','Lookbook',C.nav.lookbook,''],['#maison','Maison',C.nav.maison,'']];
+$('#mlinks').innerHTML=MENU.map(([h,n,img,s],i)=>`<li><a href="${h}" data-img="${img}" style="--i:${i}">${esc(n)}${s?`<small>${s}</small>`:''}</a></li>`).join('');
+const menuImg=$('#menu-img');
+$('#mlinks').addEventListener('pointerover',e=>{const a=e.target.closest('a');if(a&&!menuImg.src.endsWith(a.dataset.img)){menuImg.classList.add('off');setTimeout(()=>{menuImg.src=a.dataset.img;menuImg.classList.remove('off')},260)}});
+
+/* ---------- overlays ---------- */
+let openEl=null,lastFocus=null;
+const scrim=$('#scrim');
+function openLayer(id,btn){
+  closeAll(true);lastFocus=btn||document.activeElement;const el=$('#'+id);el.hidden=false;openEl=el;
+  if(btn)btn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';
+  if(id==='menu'){menuImg.src=C.nav.genti;el.classList.remove('anim');void el.offsetWidth;el.classList.add('anim');if(!RM.matches)turnPanels(()=>{},true)}
+  if(id==='bag'){scrim.classList.add('on');requestAnimationFrame(()=>el.classList.add('on'));renderBag();track('view_cart',{items:bag.map(b=>({item_id:b.id+'--'+b.v,quantity:b.q}))})}
+  if(id==='search'){scrim.classList.add('on');setTimeout(()=>$('#q').focus(),30);search()}
+  else setTimeout(()=>(el.querySelector('[data-close]')||el).focus(),40);
+}
+function closeAll(keepFocus){
+  if(!openEl)return;const el=openEl;openEl=null;scrim.classList.remove('on');document.body.style.overflow='';
+  $$('[aria-expanded="true"]').forEach(b=>b.setAttribute('aria-expanded','false'));
+  if(el.id==='bag'){el.classList.remove('on');setTimeout(()=>{if(openEl!==el)el.hidden=true},560)}else el.hidden=true;
+  if(!keepFocus&&lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true});
+}
+$('#menu-open').addEventListener('click',e=>openLayer('menu',e.currentTarget));
+$('#search-open').addEventListener('click',e=>openLayer('search',e.currentTarget));
+$('#bag-open').addEventListener('click',e=>openLayer('bag',e.currentTarget));
+scrim.addEventListener('click',()=>closeAll());
+document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeAll()});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&openEl){closeAll();return}
+  if(e.key==='Tab'&&openEl){const f=$$('a[href],button:not([disabled]),input,[tabindex="0"]',openEl).filter(x=>x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+
+/* ---------- search ---------- */
+function search(){
+  const q=norm($('#q').value.trim());
+  const res=[];
+  for(const p of P)for(const v of p.variants){const hay=norm([p.name,p.tag,v.name,catName(p.cat)].join(' '));if(!q||q.split(/\s+/).every(w=>hay.includes(w)))res.push([p,v])}
+  const seen=new Set(),list=q?res:PICKS.map(([id,k])=>{const p=byId(id);return[p,vOf(p,k)]});
+  const out=list.filter(([p,v])=>{const k=q?p.id+v.key:p.id;if(seen.has(k))return false;seen.add(k);return true}).slice(0,8);
+  $('#q-res').innerHTML=out.map(([p,v],i)=>card(p,v,i)).join('');
+  $('#q-status').textContent=q?(res.length?`${res.length} rezultate`:'Niciun obiect găsit. Încearcă „geantă”, „cercei” sau o culoare.'):'Sugestii';
+}
+let qT;$('#q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(()=>{search();if($('#q').value.trim().length>2)track('search',{search_term:$('#q').value.trim()})},180)});
+
+/* ---------- bag ---------- */
+let bag=[];try{bag=JSON.parse(localStorage.getItem('spc-bag')||'[]').filter(b=>byId(b.id))}catch(e){bag=[]}
+function saveBag(){try{localStorage.setItem('spc-bag',JSON.stringify(bag))}catch(e){}$('#bag-count').textContent=bag.reduce((s,b)=>s+b.q,0)}
+function addToBag(p,v){const f=bag.find(b=>b.id===p.id&&b.v===v.key);if(f)f.q++;else bag.push({id:p.id,v:v.key,q:1});saveBag();track('add_to_cart',{currency:'RON',value:priceOf(p,v),items:[gaItem(p,v)]})}
+function renderBag(){
+  const L=$('#bag-list'),F=$('#bag-f');
+  if(!bag.length){L.innerHTML=`<div class="empty"><p>Coșul este gol.</p><a class="lnk" href="#colectie-toate">Descoperă colecția</a></div>`;F.innerHTML='';return}
+  let sum=0;
+  L.innerHTML=bag.map((b,i)=>{const p=byId(b.id),v=vOf(p,b.v),pr=priceOf(p,v)||0;sum+=pr*b.q;return `<div class="bag-it"><img src="${v.imgs[0]}" alt="" loading="lazy"><div><a href="#produs-${p.id}--${v.key}" style="font-weight:500">${esc(p.name)}</a><div class="v">${esc(v.name)}</div><div class="qty" role="group" aria-label="Cantitate ${esc(p.name)}"><button data-q="-1" data-i="${i}" aria-label="Scade cantitatea">−</button><span>${b.q}</span><button data-q="1" data-i="${i}" aria-label="Crește cantitatea">+</button></div></div><div style="display:grid;justify-items:end;gap:8px"><span class="price">${fmt(pr*b.q)}</span><button class="rm" data-rm="${i}">Elimină</button></div></div>`}).join('');
+  F.innerHTML=`<div class="row"><span>Subtotal</span><span class="price">${fmt(sum)}</span></div><p class="note">Livrarea se calculează la finalizarea comenzii.</p><button class="btn" id="checkout">Finalizează comanda</button><p class="note" id="co-msg" aria-live="polite"></p>`;
+}
+$('#bag').addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]'),r=e.target.closest('[data-rm]');
+  if(q){const b=bag[+q.dataset.i];b.q+=+q.dataset.q;if(b.q<1)bag.splice(+q.dataset.i,1);saveBag();renderBag()}
+  if(r){const b=bag[+r.dataset.rm],p=byId(b.id),v=vOf(p,b.v);track('remove_from_cart',{items:[gaItem(p,v,b.q)]});bag.splice(+r.dataset.rm,1);saveBag();renderBag();$('#bag .bag-h button').focus()}
+  if(e.target.id==='checkout'){track('begin_checkout',{currency:'RON',items:bag.map(b=>{const p=byId(b.id);return gaItem(p,vOf(p,b.v),b.q)})});$('#co-msg').textContent='Prototip: plata online se conectează la lansarea magazinului.'}
+});
+saveBag();
+
+/* ---------- views ---------- */
+function viewCol(c){
+  const items=listFor(c);
+  const cb=(C.cols||{})[c];
+  return `${cb&&cb.src?`<section class="bnr bnr-col" data-tone="${cb.tone||'light'}" aria-label="${esc(cb.title||'')}">${bnrInner(cb,'p')}</section>`:''}<section class="band wrap" style="padding-top:clamp(40px,5vw,72px)"><div class="pg-h"><div><nav class="crumb" aria-label="Fir de navigare"><a href="#acasa">Acasă</a><span aria-hidden="true">/</span><span>Colecții</span></nav><h1 class="h1" tabindex="-1">${esc(catName(c))}</h1></div><p class="body">${esc(CAT_COPY[c]||'')}</p></div>
+  <nav class="cat-nav" aria-label="Colecții">${[['toate','Toate'],...CATS].map(([k,n])=>`<a href="#colectie-${k}" ${k===c?'aria-current="page"':''}>${esc(n)}</a>`).join('')}<span class="count">${items.length} obiecte</span></nav>
+  <div class="grid">${items.map(([p,v],i)=>card(p,v,i)).join('')}</div></section>`;
+}
+function viewPdp(p,v,vt){
+  const pr=priceOf(p,v);
+  const gi=galImgs(p,v);
+  const gal=gi.map((g,i)=>`<figure${g.worn?' class="worn"':''}>${i===0?'<div class="wash" id="pdp-wash"></div>':''}<img ${i===0?`class="pdp-main"${vt?' style="view-transition-name:pimg"':''}`:''}${g.pos?` style="object-position:${g.pos}"`:''} src="${g.src}" alt="${esc(g.alt)}" ${i>1?'loading="lazy"':''} decoding="async" width="1200" height="1200"></figure>`).join('');
+  const sw=p.variants.length>1?`<div><p class="opt-l">${p.cat==='bijuterii'?'Finisaj':'Culoare'}: <b id="pdp-vn">${esc(v.name)}</b></p><div class="sw" id="pdp-sw" role="group" aria-label="Alege varianta" style="margin-top:10px">${p.variants.map(x=>`<button style="--c:${x.hex}" aria-pressed="${x.key===v.key}" aria-label="${esc(x.name)}" data-k="${x.key}"><i></i></button>`).join('')}</div></div>`:'';
+  const buy=pr==null?`<div class="req"><button class="btn" id="req-btn" aria-expanded="false" aria-controls="req-f">Solicită o prezentare privată</button><form id="req-f" hidden novalidate><label class="label" for="req-e">Adresa de e-mail</label><div class="field"><input id="req-e" type="email" autocomplete="email" placeholder="nume@exemplu.ro"><button type="submit">Trimite</button></div><p class="msg" id="req-m" aria-live="polite"></p></form></div>`:`<button class="btn" id="add">Adaugă în coș</button>`;
+  const rel=P.filter(x=>x.cat!==p.cat).filter((x,i)=>i%3===0).slice(0,4);
+  return `<article class="pdp" style="--accent:${v.hex}"><div><div class="gal" id="gal">${gal}</div><div class="gal-ctl"><button class="ib" id="g-prev" aria-label="Imaginea anterioară"><svg class="ico"><use href="#i-back"/></svg></button><span id="g-n">1 / ${gi.length}</span><button class="ib" id="g-next" aria-label="Imaginea următoare"><svg class="ico"><use href="#i-arrow"/></svg></button></div></div>
+  <div class="info"><nav class="crumb" aria-label="Fir de navigare"><a href="#acasa">Acasă</a><span aria-hidden="true">/</span><a href="#colectie-${p.cat}">${esc(catName(p.cat))}</a></nav>
+  <h1 tabindex="-1">${esc(p.name)}</h1><p class="price" id="pdp-price">${fmt(pr)}</p><p class="tag">${esc(p.tag)}</p>
+  ${p.variants.length>1?`<div class="ghost" id="pdp-ghost" aria-hidden="true">${letters(v.name)}</div>`:''}
+  ${sw}${buy}<p class="msg" id="add-m" aria-live="polite"></p>
+  <div class="acc"><details open><summary>Descriere</summary><div class="in"><p>${esc(p.desc)}</p></div></details><details><summary>Detalii</summary><div class="in"><ul>${p.details.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div></details><details><summary>Livrare și retur</summary><div class="in"><p>Livrare prin curier în toată România, în ambalajul de cadou Se Poartă Cartea. Poți returna obiectul în 14 zile de la primire.</p></div></details></div></div></article>
+  <section class="band wrap" style="padding-top:0"><div class="sec-h"><h2 class="h2">Completează povestea</h2></div><div class="grid">${rel.map((x,i)=>card(x,x.variants[0],i)).join('')}</div></section>`;
+}
+function viewLook(){
+  const txt=['Pereți albi, lumină laterală și o singură culoare: obiectul.','Pânză lăcuită, purtată în diagonală peste o cămașă albă.','Totul alb și negru. Mai puțin geanta.','Tote-ul oranj, pe treptele galeriei.','Punct și virgulă: pauza dintre două gânduri, purtată la ureche.','Bleumarin și gri perlă, prin galerie.'];
+  return `<section class="page-band wrap"><div class="pg-h"><div><nav class="crumb" aria-label="Fir de navigare"><a href="#acasa">Acasă</a><span aria-hidden="true">/</span><span>Lookbook</span></nav><h1 class="h1" tabindex="-1">Lookbook</h1></div><p class="body">Galerie albă, croieli negre, cămăși albe supradimensionate. Culoarea vine doar din obiecte.</p></div>
+  <div class="lb">${C.look.map((l,i)=>`<div class="lb-row"><figure><img src="${l.src}" alt="${esc(l.alt)}" style="object-position:${l.pos||'50% 50%'}" ${i?'loading="lazy"':''}></figure><div><p class="lead">${esc(txt[i]||'')}</p><a class="lnk" href="#produs-${l.link}">${esc(l.caption)}</a></div></div>`).join('')}</div></section>`;
+}
+function viewMaison(){
+  return `<section class="band wrap state" style="padding-top:clamp(40px,5vw,72px)"><div class="state-mark"><svg class="reveal" viewBox="${$('#reveal').getAttribute('viewBox')}" aria-hidden="true"><defs><mask id="pages2" maskUnits="userSpaceOnUse">${$('#pages').innerHTML}</mask></defs><g mask="url(#pages2)"><use href="#emblem"/></g></svg></div>
+  <div class="state-copy"><nav class="crumb" aria-label="Fir de navigare"><a href="#acasa">Acasă</a><span aria-hidden="true">/</span><span>Maison</span></nav><h1 class="h1" tabindex="-1">Maison</h1><p class="lead">Se Poartă Cartea face obiecte pentru oameni care citesc: genți în care încape un roman, bijuterii desenate după semnele de punctuație, semne de carte lucrate în Italia și jurnale pentru primele povești ale unei familii.</p><p class="body">Emblema noastră este o siluetă care poartă o carte deschisă ca pe o pelerină. De acolo vine numele și tot restul: cartea nu stă pe raft, se poartă.</p></div></section>
+  <section class="band wrap" style="padding-top:0"><div class="pr"><div><h3>Obiectul</h3><p class="body">Fiecare piesă este tratată ca un obiect de design și fotografiată așa cum este, în culorile ei reale.</p></div><div><h3>Lectura</h3><p class="body">Formele vin din tipografie: ghilimele, virgule, ampersanduri și glife gravate în metal.</p></div><div><h3>Culoarea</h3><p class="body">Alb, negru și o singură voce de culoare: cea a obiectului pe care îl porți.</p></div></div></section>`;
+}
+
+/* ---------- PDP behaviour ---------- */
+function bindPdp(p,v){
+  track('view_item',{currency:'RON',value:priceOf(p,v),items:[gaItem(p,v)]});
+  setLd({"@context":"https://schema.org","@type":"Product","name":p.name,"description":p.desc,"brand":{"@type":"Brand","name":"Se Poartă Cartea"},"color":v.name,"image":v.imgs,"offers":priceOf(p,v)==null?undefined:{"@type":"Offer","priceCurrency":"RON","price":priceOf(p,v),"availability":"https://schema.org/InStock"}});
+  const gal=$('#gal');
+  const upd=()=>{const i=Math.round(gal.scrollLeft/gal.clientWidth)+1;const n=$('#g-n');if(n)n.textContent=`${i} / ${gal.children.length}`};
+  gal.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+  $('#g-prev')?.addEventListener('click',()=>gal.scrollBy({left:-gal.clientWidth,behavior:RM.matches?'auto':'smooth'}));
+  $('#g-next')?.addEventListener('click',()=>gal.scrollBy({left:gal.clientWidth,behavior:RM.matches?'auto':'smooth'}));
+  $('#pdp-sw')?.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.getAttribute('aria-pressed')==='true')return;const nv=vOf(p,b.dataset.k);
+    wash($('#pdp-wash'),nv.hex);
+    setTimeout(()=>{const gi=galImgs(p,nv);$$('#gal figure').forEach((f,i)=>{if(i>=gi.length)f.remove()});gi.forEach((g,i)=>{let f=$$('#gal figure')[i];if(!f){f=document.createElement('figure');f.innerHTML='<img decoding="async">';gal.appendChild(f)}f.classList.toggle('worn',!!g.worn);const im=f.querySelector('img');im.src=g.src;im.alt=g.alt;im.style.objectPosition=g.pos||''});upd()},RM.matches?0:420);
+    $('.pdp').style.setProperty('--accent',nv.hex);$('#pdp-vn').textContent=nv.name;$('#pdp-ghost').innerHTML=letters(nv.name);fit($('#pdp-ghost'));$('#pdp-price').textContent=fmt(priceOf(p,nv));
+    $$('#pdp-sw button').forEach(x=>x.setAttribute('aria-pressed',x===b));v=nv;cur='#produs-'+p.id+'--'+nv.key;history.replaceState(null,'',cur);
+    track('select_color',{item_id:p.id+'--'+nv.key,color:nv.name,location:'pdp'});
+  });
+  $('#add')?.addEventListener('click',()=>{addToBag(p,v);$('#add-m').textContent=`${p.name} · ${v.name} a fost adăugat în coș.`;setTimeout(()=>openLayer('bag',$('#bag-open')),500)});
+  $('#req-btn')?.addEventListener('click',e=>{const f=$('#req-f');f.hidden=!f.hidden;e.currentTarget.setAttribute('aria-expanded',!f.hidden);if(!f.hidden)$('#req-e').focus()});
+  $('#req-f')?.addEventListener('submit',e=>{e.preventDefault();$('#req-m').textContent=$('#req-e').checkValidity()&&$('#req-e').value?'Prototip: formularul se conectează la lansare. Nicio cerere nu a fost trimisă.':'Scrie o adresă de e-mail validă.'});
+}
+function setLd(o){$('#ld-page').textContent=o?JSON.stringify(o):''}
+
+/* ---------- router + transitions ---------- */
+let cur=null,skipHash=null,turning=null;
+function parse(h){
+  h=(h||'').replace(/^#/,'');
+  if(!h||h==='acasa')return{v:'home'};
+  if(h.startsWith('produs-')){const[id,k]=h.slice(7).split('--');const p=byId(id);if(p)return{v:'pdp',p,k}}
+  if(h.startsWith('colectie-')){const c=h.slice(9);if(c==='toate'||CATS.some(x=>x[0]===c))return{v:'col',c}}
+  if(h==='lookbook')return{v:'look'};
+  if(h==='maison')return{v:'maison'};
+  if(document.getElementById(h)&&vh.contains(document.getElementById(h)))return{v:'home',anchor:h};
+  return{v:'home'};
+}
+const META={home:'Se Poartă Cartea — genți, bijuterii literare, semne de carte și jurnale.',look:'Lookbook Se Poartă Cartea: galerie albă, obiecte în culorile lor reale.',maison:'Despre Se Poartă Cartea: obiecte pentru oameni care citesc.'};
+function render(r,vt){
+  closeAll(true);
+  if(r.v==='home'){vh.hidden=false;vp.hidden=true;vp.innerHTML='';document.title='Se Poartă Cartea';setLd(null);
+    if(r.anchor)document.getElementById(r.anchor).scrollIntoView();else scrollTo(0,0);
+  }else{
+    let html='',title='';
+    if(r.v==='col'){html=viewCol(r.c);title=catName(r.c)}
+    if(r.v==='pdp'){const v=vOf(r.p,r.k);html=viewPdp(r.p,v,vt);title=`${r.p.name} · ${v.name}`}
+    if(r.v==='look'){html=viewLook();title='Lookbook'}
+    if(r.v==='maison'){html=viewMaison();title='Maison'}
+    vp.innerHTML=html;vh.hidden=true;vp.hidden=false;scrollTo(0,0);setLd(null);
+    document.title=`${title} — Se Poartă Cartea`;
+    if(r.v==='pdp'){bindPdp(r.p,vOf(r.p,r.k));fit($('#pdp-ghost'))}
+    if(r.v==='col')track('view_item_list',{item_list_name:catName(r.c)});
+    const h1=$('h1',vp);if(h1)h1.focus({preventScroll:true});
+  }
+  $('meta[name=description]').content=r.v==='pdp'?r.p.desc:r.v==='col'?(CAT_COPY[r.c]||META.home):(META[r.v]||META.home);
+  $$('.nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')===location.hash));
+  track('page_view',{page_location:location.href,page_title:document.title});
+  observe();layout();
+}
+function turnPanels(mid,quick){
+  if(turning)turning.forEach(a=>{try{a.finish()}catch(e){}});
+  const[t1,t2]=$$('.turn i');
+  const o={duration:quick?380:460,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'};
+  const a1=t1.animate([{transform:'translateX(101%) skewX(-6deg)'},{transform:'translateX(0) skewX(0)'}],o);
+  const a2=t2.animate([{transform:'translateX(101%) skewX(-6deg)'},{transform:'translateX(0) skewX(0)'}],{...o,delay:90});
+  turning=[a1,a2];
+  a2.finished.then(()=>{mid();
+    const b2=t2.animate([{transform:'translateX(0)'},{transform:'translateX(-101%) skewX(6deg)'}],{...o,delay:40});
+    const b1=t1.animate([{transform:'translateX(0)'},{transform:'translateX(-101%) skewX(6deg)'}],{...o,delay:130});
+    turning=[b1,b2];
+    Promise.all([b1.finished,b2.finished]).then(()=>{[a1,a2,b1,b2].forEach(a=>a.cancel());turning=null}).catch(()=>{});
+  }).catch(()=>{});
+}
+function go(h,a){
+  const r=parse(h);
+  if(r.v==='home'&&r.anchor&&!vh.hidden){closeAll(true);document.getElementById(r.anchor).scrollIntoView({behavior:RM.matches?'auto':'smooth'});return}
+  const swap=vt=>{cur=h;if(location.hash!==h){skipHash=h;location.hash=h}render(r,vt)};
+  if(RM.matches){swap();return}
+  const img=a&&r.v==='pdp'&&a.closest('.card')&&a.querySelector('.m1');
+  if(img&&document.startViewTransition){
+    img.style.viewTransitionName='pimg';
+    const t=document.startViewTransition(()=>{img.style.viewTransitionName='';swap(true)});
+    t.finished.finally(()=>{const m=$('.pdp-main');if(m)m.style.viewTransitionName=''});return;
+  }
+  turnPanels(()=>swap(false));
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(a.hasAttribute('data-skip')){$('#main').focus();return}
+  go(a.getAttribute('href'),a);
+});
+addEventListener('hashchange',()=>{if(location.hash===skipHash){skipHash=null;return}const h=location.hash;if(h===cur)return;cur=h;render(parse(h))});
+
+/* ---------- newsletter ---------- */
+$('#nl-form').addEventListener('submit',e=>{e.preventDefault();const i=$('#nl-email');$('#nl-msg').textContent=i.value&&i.checkValidity()?'Prototip: abonarea se conectează la lansare. Adresa nu a fost salvată.':'Scrie o adresă de e-mail validă.';if(i.value&&i.checkValidity())track('sign_up',{method:'newsletter'})});
+
+/* ---------- scroll-driven chapters ---------- */
+const lookSec=$('#look'),track_=$('#look-track'),macro=$('#macro'),mpin=$('#macro-pin');
+const wide=matchMedia('(min-width: 761px)');
+function layout(){fit($('#ce-name'));fit($('#pdp-ghost'));
+  document.documentElement.classList.toggle('static',RM.matches);
+  const pin=!RM.matches&&wide.matches;
+  lookSec.classList.toggle('pin',pin);
+  if(pin){const dist=Math.max(0,track_.scrollWidth-innerWidth);lookSec.style.height=`${dist+innerHeight}px`}else{lookSec.style.height='';track_.style.transform=''}
+  onScroll();
+}
+let ticking=false;
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;if(vh.hidden)return;
+  if(!RM.matches){const r=macro.getBoundingClientRect(),tot=macro.offsetHeight-innerHeight;const p=clamp(-r.top/Math.max(1,tot),0,1);
+    mpin.style.setProperty('--p0',p.toFixed(3));mpin.style.setProperty('--p1',clamp((p-.18)/.3,0,1).toFixed(3));mpin.style.setProperty('--p2',clamp((p-.6)/.3,0,1).toFixed(3));
+    const s=p<.33?0:p<.72?1:2;$$('#steps li').forEach((li,i)=>li.classList.toggle('on',i===s))}
+  if(lookSec.classList.contains('pin')){const r=lookSec.getBoundingClientRect(),tot=lookSec.offsetHeight-innerHeight;const p=clamp(-r.top/Math.max(1,tot),0,1);track_.style.transform=`translate3d(${(-p*Math.max(0,track_.scrollWidth-innerWidth)).toFixed(1)}px,0,0)`}
+})}
+addEventListener('scroll',onScroll,{passive:true});
+let rT;addEventListener('resize',()=>{clearTimeout(rT);rT=setTimeout(layout,120)});
+RM.addEventListener?.('change',layout);wide.addEventListener?.('change',layout);
+const lkStep=d=>{const lp=$('#look-pin');lp.scrollBy({left:d*lp.clientWidth*.7,behavior:RM.matches?'auto':'smooth'})};
+$('#lk-prev').addEventListener('click',()=>lkStep(-1));$('#lk-next').addEventListener('click',()=>lkStep(1));
+$('#look-pin').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();lkStep(1)}if(e.key==='ArrowLeft'){e.preventDefault();lkStep(-1)}});
+
+/* ---------- in-view reveals ---------- */
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.25}):null;
+function observe(){$$('.punct,.reveal,.jw,.bnr').forEach(el=>{if(el.classList.contains('in'))return;if(io&&!RM.matches)io.observe(el);else el.classList.add('in')})}
+const heroIo='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>hero.classList.toggle('paused',H.paused||!en.isIntersecting))):null;
+heroIo&&heroIo.observe(hero);
+
+/* ---------- boot ---------- */
+cur=location.hash||'';
+const first=parse(location.hash);
+if(first.v!=='home'||first.anchor)render(first);else{observe();layout();track('page_view',{page_location:location.href,page_title:document.title})}
+addEventListener('load',layout);
+}
+</script>
+</body>
+</html>
