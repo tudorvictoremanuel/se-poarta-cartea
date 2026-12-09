@@ -350,7 +350,6 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .acc ul{display:grid;gap:6px}
 .acc li::before{content:"— "}
 .req{display:grid;gap:12px}
-.info>.lnk{justify-self:start}
 @media(max-width:900px){.pdp{grid-template-columns:minmax(0,1fr);padding-top:0}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;margin:0 calc(var(--g)*-1);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{flex:0 0 100%;scroll-snap-align:start}.gal-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font-size:13px}.info{position:static}}
 .page-band{padding:clamp(40px,5vw,72px) var(--g) clamp(64px,8vw,128px)}
 .lb{display:grid;gap:clamp(48px,7vw,120px)}
@@ -790,7 +789,7 @@ function viewPdp(p,v,vt){
   <div class="info"><nav class="crumb" aria-label="Fir de navigare"><a href="#acasa">Acasă</a><span aria-hidden="true">/</span><a href="#colectie-${p.cat}">${esc(catName(p.cat))}</a></nav>
   <h1 tabindex="-1">${esc(p.name)}</h1><p class="price" id="pdp-price">${fmt(pr)}</p><p class="tag">${esc(p.tag)}</p>
   ${p.variants.length>1?`<div class="ghost" id="pdp-ghost" aria-hidden="true">${letters(v.name)}</div>`:''}
-  ${sw}${buy}${p.url?`<a class="lnk" href="${p.url}" target="_blank" rel="noopener">Vezi cartea pe sepoartacartea.ro ↗</a>`:''}<p class="msg" id="add-m" aria-live="polite"></p>
+  ${sw}${buy}<p class="msg" id="add-m" aria-live="polite"></p>
   <div class="acc"><details open><summary>Descriere</summary><div class="in"><p>${esc(p.desc)}</p></div></details><details><summary>Detalii</summary><div class="in"><ul>${p.details.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div></details><details><summary>Livrare și retur</summary><div class="in"><p>Livrare prin curier în toată România, în ambalajul de cadou Se Poartă Cartea. Poți returna obiectul în 14 zile de la primire.</p></div></details></div></div></article>
   <section class="band wrap" style="padding-top:0"><div class="sec-h"><h2 class="h2">Completează povestea</h2></div><div class="grid">${rel.map((x,i)=>card(x,x.variants[0],i)).join('')}</div></section>`;
 }
